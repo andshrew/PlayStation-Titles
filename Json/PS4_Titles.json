@@ -533217,12 +533217,12 @@
     "titleId": "CUSA60406_00",
     "conceptId": 10009972,
     "name": "Kaptain Brawe: A Brawe New World",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB0548-CUSA60406_00-0744301718881967",
+    "region": "UB",
+    "publisherId": "UB0548",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60407_00",
@@ -533591,6 +533591,17 @@
     "titleId": "CUSA60512_00",
     "conceptId": 10021732,
     "name": "Clubbed Seal",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60514_00",
+    "conceptId": 10021836,
+    "name": "Pottery Simulator: Kiln & Brush",
     "contentId": null,
     "region": null,
     "publisherId": null,
