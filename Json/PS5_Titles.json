@@ -154427,7 +154427,7 @@
     "titleId": "PPSA32281_00",
     "conceptId": 10016414,
     "name": "DRAGON QUEST MONSTERS: The Withered World",
-    "contentId": null,
+    "contentId": "JP0082-PPSA32281_00-DQM4000000000000",
     "region": "JP",
     "publisherId": "JP0082"
   },
@@ -163258,8 +163258,8 @@
   {
     "titleId": "PPSA34056_00",
     "conceptId": 10017364,
-    "name": "Rayman Legends Retold Deluxe Edition",
-    "contentId": null,
+    "name": "Rayman Legends Retold",
+    "contentId": "EP0001-PPSA34056_00-GAME000000000000",
     "region": "EP",
     "publisherId": "EP0001"
   },
@@ -169136,6 +169136,14 @@
     "publisherId": "UB2099"
   },
   {
+    "titleId": "PPSA35104_00",
+    "conceptId": 10014375,
+    "name": "Technocide",
+    "contentId": "EB1720-PPSA35104_00-0132216912821501",
+    "region": "EB",
+    "publisherId": "EB1720"
+  },
+  {
     "titleId": "PPSA35106_00",
     "conceptId": 10017971,
     "name": "Adorable Adventures",
@@ -171038,6 +171046,14 @@
     "contentId": "HB1900-PPSA35562_00-0700341064285620",
     "region": "HB",
     "publisherId": "HB1900"
+  },
+  {
+    "titleId": "PPSA35563_00",
+    "conceptId": 10015232,
+    "name": "Sea of Remnants",
+    "contentId": "HP7588-PPSA35563_00-0540463064786284",
+    "region": "HP",
+    "publisherId": "HP7588"
   },
   {
     "titleId": "PPSA35565_00",
@@ -175752,6 +175768,14 @@
     "publisherId": "HB2135"
   },
   {
+    "titleId": "PPSA36700_00",
+    "conceptId": 10018975,
+    "name": "OH DEMON! Fix my TV",
+    "contentId": "EP6325-PPSA36700_00-OHDEMONFIXMYTVPS",
+    "region": "EP",
+    "publisherId": "EP6325"
+  },
+  {
     "titleId": "PPSA36708_00",
     "conceptId": 10018981,
     "name": "\u30a2\u30fc\u30b1\u30fc\u30c9\u30a2\u30fc\u30ab\u30a4\u30d6\u30b92 \u30b6\u30fb\u30cf\u30b9\u30e9\u30fc",
@@ -175875,9 +175899,9 @@
     "titleId": "PPSA36732_00",
     "conceptId": 10018735,
     "name": "Mystery Avatar Tiles",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB2237-PPSA36732_00-0226709531389211",
+    "region": "JB",
+    "publisherId": "JB2237"
   },
   {
     "titleId": "PPSA36733_00",
@@ -181451,7 +181475,7 @@
     "titleId": "PPSA38212_00",
     "conceptId": 10019830,
     "name": "Thief: The Dark Project Remastered",
-    "contentId": null,
+    "contentId": "UP0913-PPSA38212_00-0877603519890164",
     "region": "UP",
     "publisherId": "UP0913"
   },
@@ -182600,6 +182624,14 @@
     "publisherId": "EP6985"
   },
   {
+    "titleId": "PPSA38791_00",
+    "conceptId": 10020183,
+    "name": "Ghost Receipt",
+    "contentId": "UP7543-PPSA38791_00-0840103844772579",
+    "region": "UP",
+    "publisherId": "UP7543"
+  },
+  {
     "titleId": "PPSA38793_00",
     "conceptId": 10020184,
     "name": "Bone Marrow 2",
@@ -183392,6 +183424,14 @@
     "publisherId": "UB2099"
   },
   {
+    "titleId": "PPSA39101_00",
+    "conceptId": 10018959,
+    "name": "LaunderingSimulator",
+    "contentId": "JB2266-PPSA39101_00-0764202953448495",
+    "region": "JB",
+    "publisherId": "JB2266"
+  },
+  {
     "titleId": "PPSA39111_00",
     "conceptId": 10020353,
     "name": "The Adventures Of Captain J",
@@ -183742,6 +183782,14 @@
     "contentId": "JP0571-PPSA39310_00-HAMPRDC000000001",
     "region": "JP",
     "publisherId": "JP0571"
+  },
+  {
+    "titleId": "PPSA39311_00",
+    "conceptId": 10012485,
+    "name": "Hela: of Mice & Magic",
+    "contentId": "UB1974-PPSA39311_00-MYCOMWUGHELAGAME",
+    "region": "UB",
+    "publisherId": "UB1974"
   },
   {
     "titleId": "PPSA39320_00",
@@ -184294,6 +184342,14 @@
     "contentId": "EP1549-PPSA39672_00-PLWWEEDSM0000001",
     "region": "EP",
     "publisherId": "EP1549"
+  },
+  {
+    "titleId": "PPSA39699_00",
+    "conceptId": 10020695,
+    "name": "The Falconeer: Revolution Remaster",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "PPSA39705_00",
@@ -185072,6 +185128,38 @@
     "publisherId": "UP3698"
   },
   {
+    "titleId": "PPSA40180_00",
+    "conceptId": 10021016,
+    "name": "Tunguska: The Visitation Complete Edition",
+    "contentId": "EP1411-PPSA40180_00-0196948983458040",
+    "region": "EP",
+    "publisherId": "EP1411"
+  },
+  {
+    "titleId": "PPSA40181_00",
+    "conceptId": 10021016,
+    "name": "Tunguska: The Visitation Complete Edition",
+    "contentId": "EP1411-PPSA40181_00-0082027286801017",
+    "region": "EP",
+    "publisherId": "EP1411"
+  },
+  {
+    "titleId": "PPSA40182_00",
+    "conceptId": 10021016,
+    "name": "Tunguska: The Visitation Complete Edition",
+    "contentId": "EP1411-PPSA40182_00-0695901695155761",
+    "region": "EP",
+    "publisherId": "EP1411"
+  },
+  {
+    "titleId": "PPSA40183_00",
+    "conceptId": 10021016,
+    "name": "Tunguska: The Visitation Complete Edition",
+    "contentId": "EP1411-PPSA40183_00-0922290549488356",
+    "region": "EP",
+    "publisherId": "EP1411"
+  },
+  {
     "titleId": "PPSA40192_00",
     "conceptId": 10012946,
     "name": "Empires Shall Fall",
@@ -185688,6 +185776,14 @@
     "publisherId": "UB0786"
   },
   {
+    "titleId": "PPSA40649_00",
+    "conceptId": 10021325,
+    "name": "Pictaku: Chrismas",
+    "contentId": "UP8556-PPSA40649_00-0285807633857038",
+    "region": "UP",
+    "publisherId": "UP8556"
+  },
+  {
     "titleId": "PPSA40653_00",
     "conceptId": 202806,
     "name": "METRO Redux",
@@ -185912,12 +186008,28 @@
     "publisherId": "UB0683"
   },
   {
+    "titleId": "PPSA40969_00",
+    "conceptId": 10014743,
+    "name": "Arrowstorm Ascendant",
+    "contentId": "HB1620-PPSA40969_00-0439741705052178",
+    "region": "HB",
+    "publisherId": "HB1620"
+  },
+  {
     "titleId": "PPSA41003_00",
     "conceptId": 10021543,
     "name": "Real Estate Dice Tycoon",
     "contentId": "UP7552-PPSA41003_00-0251878771102899",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41010_00",
+    "conceptId": 10021550,
+    "name": "Comunidad de Zombis: Zombie Apartment Block Defense",
+    "contentId": "UB1503-PPSA41010_00-0807881298133369",
+    "region": "UB",
+    "publisherId": "UB1503"
   },
   {
     "titleId": "PPSA41016_00",
@@ -185950,5 +186062,13 @@
     "contentId": "EB2797-PPSA41171_00-0369875855721074",
     "region": "EB",
     "publisherId": "EB2797"
+  },
+  {
+    "titleId": "PPSA41198_00",
+    "conceptId": 10021699,
+    "name": "Mothergraft",
+    "contentId": "UB0111-PPSA41198_00-0665504196330426",
+    "region": "UB",
+    "publisherId": "UB0111"
   }
 ]

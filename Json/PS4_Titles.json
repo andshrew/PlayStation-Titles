@@ -212630,6 +212630,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA24862_00",
+    "conceptId": 10001616,
+    "name": "Strike Force 4 - Joint Ops",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA24868_00",
     "conceptId": 10001617,
     "name": "HardCube",
@@ -527871,12 +527882,12 @@
     "titleId": "CUSA59503_00",
     "conceptId": 10019797,
     "name": "Blightstone",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP1070-CUSA59503_00-0516163241348777",
+    "region": "EP",
+    "publisherId": "EP1070",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59505_00",
@@ -529925,6 +529936,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA59831_00",
+    "conceptId": 10014375,
+    "name": "Technocide",
+    "contentId": "EB1720-CUSA59831_00-0152418461295746",
+    "region": "EB",
+    "publisherId": "EB1720",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA59837_00",
     "conceptId": 10020327,
     "name": "Arcade Archives BALLOON BOMBER",
@@ -530103,13 +530125,13 @@
   {
     "titleId": "CUSA59864_00",
     "conceptId": 10015216,
-    "name": "ONE MAP - Never Ending Battle Royale",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "ONE MAP - Never Ending Battle Royale BETA",
+    "contentId": "HB1695-CUSA59864_00-0214284424165544",
+    "region": "HB",
+    "publisherId": "HB1695",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59865_00",
@@ -531507,6 +531529,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60086_00",
+    "conceptId": 10020903,
+    "name": "Gravity Storm: First Mission",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60088_00",
@@ -533052,12 +533085,12 @@
     "titleId": "CUSA60346_00",
     "conceptId": 10021405,
     "name": "Cozy Christmas Jigsaw Puzzles",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB0249-CUSA60346_00-0737858477974515",
+    "region": "UB",
+    "publisherId": "UB0249",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60349_00",
@@ -533179,6 +533212,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60374_00",
+    "conceptId": 10021089,
+    "name": "Cat in the Box",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60375_00",
@@ -533371,6 +533415,17 @@
     "titleId": "CUSA60407_00",
     "conceptId": 10009948,
     "name": "Aquapark io",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60418_00",
+    "conceptId": 10021550,
+    "name": "Comunidad de Zombis",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -533580,6 +533635,17 @@
     "titleId": "CUSA60459_00",
     "conceptId": 10021712,
     "name": "Cold Intercept",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60460_00",
+    "conceptId": 10021713,
+    "name": "Super Idle Racer",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -533819,6 +533885,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60522_00",
+    "conceptId": 10021856,
+    "name": "Brawlmancer",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60527_00",
     "conceptId": 10021844,
     "name": "Memory of Memorie : A Chill Story",
@@ -533833,6 +533910,28 @@
     "titleId": "CUSA60528_00",
     "conceptId": 10021844,
     "name": "Memory of Memorie : A Chill Story",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60529_00",
+    "conceptId": 10021798,
+    "name": "Penelope Pendrick and the Art of Deceit",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60534_00",
+    "conceptId": 10021865,
+    "name": "Witchshelf Tidy Up",
     "contentId": null,
     "region": null,
     "publisherId": null,
