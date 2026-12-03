@@ -463212,13 +463212,13 @@
   {
     "titleId": "CUSA52680_00",
     "conceptId": 10013545,
-    "name": "Fall Up",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Fall Up \u30d4\u30e7\u30f3\u30d4\u30e7\u30f3\u5927\u5192\u967a",
+    "contentId": "UP7788-CUSA52680_00-FALLUP000PS4FULL",
+    "region": "UP",
+    "publisherId": "UP7788",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA52681_00",
@@ -529235,12 +529235,12 @@
     "titleId": "CUSA59730_00",
     "conceptId": 10020169,
     "name": "YAMIGATARI: FOR3ST",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2005-CUSA59730_00-YAMIGATARIFOR3ST",
+    "region": "UP",
+    "publisherId": "UP2005",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59733_00",
@@ -529340,6 +529340,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA59745_00",
+    "conceptId": 10020182,
+    "name": "Arcade Archives 2 TECMO CUP",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA59746_00",
@@ -529675,9 +529686,9 @@
     "titleId": "CUSA59788_00",
     "conceptId": 10020130,
     "name": "MANIC MINER",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP7357-CUSA59788_00-0139703114947543",
+    "region": "EP",
+    "publisherId": "EP7357",
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
@@ -532832,12 +532843,12 @@
     "titleId": "CUSA60301_00",
     "conceptId": 10021328,
     "name": "Sort The Bunnies",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2024-CUSA60301_00-0085661778277682",
+    "region": "HB",
+    "publisherId": "HB2024",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60302_00",
@@ -532964,12 +532975,12 @@
     "titleId": "CUSA60322_00",
     "conceptId": 10021369,
     "name": "NEVER A PENALTY",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB1503-CUSA60322_00-0865510719669068",
+    "region": "UB",
+    "publisherId": "UB1503",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60323_00",
@@ -533091,6 +533102,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60347_00",
+    "conceptId": 10021422,
+    "name": "Slotline: Slot Car Incremental",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60349_00",
@@ -533511,6 +533533,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60439_00",
+    "conceptId": 10021650,
+    "name": "Carrot Smash 2",
+    "contentId": "UB0851-CUSA60439_00-CARROTSMASH2PS40",
+    "region": "UB",
+    "publisherId": "UB0851",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60442_00",
     "conceptId": 10019833,
     "name": "We Die Standing",
@@ -533863,6 +533896,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60513_00",
+    "conceptId": 10021828,
+    "name": "Toy Machines: Playroom Rally",
+    "contentId": "UP7552-CUSA60513_00-0370374808552408",
+    "region": "UP",
+    "publisherId": "UP7552",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60514_00",
     "conceptId": 10021836,
     "name": "Pottery Simulator: Kiln & Brush",
@@ -533932,6 +533976,28 @@
     "titleId": "CUSA60534_00",
     "conceptId": 10021865,
     "name": "Witchshelf Tidy Up",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60537_00",
+    "conceptId": 10021866,
+    "name": "Pay to Fish",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60546_00",
+    "conceptId": 10021574,
+    "name": "IGTAP: an Incremental Game That's Also a Platformer",
     "contentId": null,
     "region": null,
     "publisherId": null,
