@@ -519885,12 +519885,12 @@
     "titleId": "CUSA58543_00",
     "conceptId": 10018666,
     "name": "Where the Heart Rests",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP0896-CUSA58543_00-WHERETHEHEARTRRG",
+    "region": "EP",
+    "publisherId": "EP0896",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA58551_00",
@@ -528113,7 +528113,7 @@
     "titleId": "CUSA59538_00",
     "conceptId": 10019830,
     "name": "Thief: The Dark Project Remastered",
-    "contentId": null,
+    "contentId": "UP0913-CUSA59538_00-0928085292648984",
     "region": "UP",
     "publisherId": "UP0913",
     "psVR": null,
@@ -529344,13 +529344,13 @@
   {
     "titleId": "CUSA59745_00",
     "conceptId": 10020182,
-    "name": "Arcade Archives 2 TECMO CUP",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Arcade Archives TECMO CUP",
+    "contentId": "JP0571-CUSA59745_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59746_00",
@@ -529691,7 +529691,7 @@
     "publisherId": "EP7357",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59790_00",
@@ -530115,12 +530115,12 @@
     "titleId": "CUSA59860_00",
     "conceptId": 10020367,
     "name": "Alphadia F",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JP0013-CUSA59860_00-JP0ALPHAF0000PS4",
+    "region": "JP",
+    "publisherId": "JP0013",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59863_00",
@@ -530896,12 +530896,12 @@
     "titleId": "CUSA59970_00",
     "conceptId": 10020622,
     "name": "Block Jam 3D",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2833-CUSA59970_00-2000000000000000",
+    "region": "UP",
+    "publisherId": "UP2833",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59971_00",
@@ -531039,6 +531039,17 @@
     "titleId": "CUSA59989_00",
     "conceptId": 10020670,
     "name": "Okko The Exiled",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA59990_00",
+    "conceptId": 10020683,
+    "name": "Sea of Solitude: The Director\u2019s Cut",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -532796,6 +532807,50 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60291_00",
+    "conceptId": 10021316,
+    "name": "Dew Weaver",
+    "contentId": "UP7962-CUSA60291_00-0574532658821861",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60292_00",
+    "conceptId": 10021316,
+    "name": "Dew Weaver",
+    "contentId": "EP7960-CUSA60292_00-0155087612129197",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60293_00",
+    "conceptId": 10021316,
+    "name": "Dew Weaver",
+    "contentId": "JP7943-CUSA60293_00-0508974997941898",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60294_00",
+    "conceptId": 10021316,
+    "name": "Dew Weaver",
+    "contentId": "HP7989-CUSA60294_00-0116784777333705",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60295_00",
     "conceptId": 10021328,
     "name": "Sort The Bunnies",
@@ -533357,6 +533412,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60396_00",
+    "conceptId": 10021538,
+    "name": "Minigolf Brake!",
+    "contentId": "UP7578-CUSA60396_00-0283390787291258",
+    "region": "UP",
+    "publisherId": "UP7578",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60397_00",
     "conceptId": 10021541,
     "name": "CLAW BELOW",
@@ -533701,12 +533767,12 @@
     "titleId": "CUSA60465_00",
     "conceptId": 10021729,
     "name": "Hell Village: A Horror Story",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP7552-CUSA60465_00-0572361872024812",
+    "region": "UP",
+    "publisherId": "UP7552",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60466_00",
@@ -533918,6 +533984,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60517_00",
+    "conceptId": 10021842,
+    "name": "Tidy Up Space",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60518_00",
     "conceptId": 10016602,
     "name": "Foxy Dumplings",
@@ -533998,6 +534075,61 @@
     "titleId": "CUSA60546_00",
     "conceptId": 10021574,
     "name": "IGTAP: an Incremental Game That's Also a Platformer",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60547_00",
+    "conceptId": 10019711,
+    "name": "Five Elements Chess",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60551_00",
+    "conceptId": 10019893,
+    "name": "Seven Chambers: Zodiac Mystery",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60553_00",
+    "conceptId": 10018500,
+    "name": "You're Nuts!",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60554_00",
+    "conceptId": 10015598,
+    "name": "Tibor: Tale of a Kind Vampire",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60557_00",
+    "conceptId": 10021919,
+    "name": "Block & Blot: The Magical Misprint",
     "contentId": null,
     "region": null,
     "publisherId": null,
