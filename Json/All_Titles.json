@@ -249723,9 +249723,9 @@
     "titleId": "CUSA39363_00",
     "conceptId": 10006867,
     "name": "Power The Light",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP7962-CUSA39363_00-0616645830273492",
+    "region": "UP",
+    "publisherId": "UP7962"
   },
   {
     "titleId": "CUSA39364_00",
@@ -384850,10 +384850,10 @@
   {
     "titleId": "CUSA59721_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
+    "name": "Fate/EXTRA Record PS4 & PS5",
     "contentId": null,
-    "region": null,
-    "publisherId": null
+    "region": "UP",
+    "publisherId": "UP1023"
   },
   {
     "titleId": "CUSA59722_00",
@@ -384922,10 +384922,10 @@
   {
     "titleId": "CUSA59735_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
+    "name": "Fate/EXTRA Record PS4 & PS5",
     "contentId": null,
-    "region": null,
-    "publisherId": null
+    "region": "EP",
+    "publisherId": "EP4492"
   },
   {
     "titleId": "CUSA59736_00",
@@ -385888,6 +385888,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA59932_00",
+    "conceptId": 10020552,
+    "name": "Sanitarium Enhanced",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA59933_00",
     "conceptId": 10020441,
     "name": "Tank Odyssey",
@@ -386026,10 +386034,10 @@
   {
     "titleId": "CUSA59957_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "HP0036-CUSA59957_00-MAINGAMEDEMO0000",
+    "region": "HP",
+    "publisherId": "HP0036"
   },
   {
     "titleId": "CUSA59958_00",
@@ -387059,9 +387067,9 @@
     "titleId": "CUSA60193_00",
     "conceptId": 10021193,
     "name": "Push & Bloom",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB1941-CUSA60193_00-0186141534449192",
+    "region": "JB",
+    "publisherId": "JB1941"
   },
   {
     "titleId": "CUSA60194_00",
@@ -387187,9 +387195,9 @@
     "titleId": "CUSA60214_00",
     "conceptId": 10021185,
     "name": "Yolk & Yonder",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB1941-CUSA60214_00-0539835256099132",
+    "region": "JB",
+    "publisherId": "JB1941"
   },
   {
     "titleId": "CUSA60215_00",
@@ -387667,9 +387675,9 @@
     "titleId": "CUSA60323_00",
     "conceptId": 10021091,
     "name": "Jungle Shoot",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2875-CUSA60323_00-0807076992325354",
+    "region": "HB",
+    "publisherId": "HB2875"
   },
   {
     "titleId": "CUSA60324_00",
@@ -387694,6 +387702,14 @@
     "contentId": "HB2226-CUSA60328_00-0101680393157744",
     "region": "HB",
     "publisherId": "HB2226"
+  },
+  {
+    "titleId": "CUSA60329_00",
+    "conceptId": 10021382,
+    "name": "Rage Swarm",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA60330_00",
@@ -387742,6 +387758,14 @@
     "contentId": null,
     "region": null,
     "publisherId": null
+  },
+  {
+    "titleId": "CUSA60340_00",
+    "conceptId": 10021413,
+    "name": "Doctor Odd Duck",
+    "contentId": "UB0108-CUSA60340_00-0911395562714256",
+    "region": "UB",
+    "publisherId": "UB0108"
   },
   {
     "titleId": "CUSA60346_00",
@@ -388411,6 +388435,14 @@
     "titleId": "CUSA60537_00",
     "conceptId": 10021866,
     "name": "Pay to Fish",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60539_00",
+    "conceptId": 10021869,
+    "name": "Pro Blackjack",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -480280,6 +480312,14 @@
     "publisherId": "UP1681"
   },
   {
+    "titleId": "PPSA20490_00",
+    "conceptId": 10009959,
+    "name": "Aeterna Lucis",
+    "contentId": "EP7009-PPSA20490_00-XXXXXXXXXXXXXXXX",
+    "region": "EP",
+    "publisherId": "EP7009"
+  },
+  {
     "titleId": "PPSA20491_00",
     "conceptId": 10009964,
     "name": "Deadside",
@@ -552952,6 +552992,14 @@
     "publisherId": "UB0337"
   },
   {
+    "titleId": "PPSA34252_00",
+    "conceptId": 10017496,
+    "name": "A Game About Digging A Hole Together",
+    "contentId": "EP5049-PPSA34252_00-DIGGINGAHOLE2000",
+    "region": "EP",
+    "publisherId": "EP5049"
+  },
+  {
     "titleId": "PPSA34256_00",
     "conceptId": 10011786,
     "name": "POOLS VR Demo",
@@ -562832,6 +562880,14 @@
     "publisherId": "EP0177"
   },
   {
+    "titleId": "PPSA36326_00",
+    "conceptId": 10018758,
+    "name": "WALLETCREDITS",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "PPSA36327_00",
     "conceptId": 10016651,
     "name": "Grounded 2 Digital Artbook and Soundtrack",
@@ -566328,12 +566384,28 @@
     "publisherId": "HP1792"
   },
   {
+    "titleId": "PPSA37097_00",
+    "conceptId": 10019173,
+    "name": "Breath of Life",
+    "contentId": "UP1675-PPSA37097_00-SYPS5BREATHOFLIF",
+    "region": "UP",
+    "publisherId": "UP1675"
+  },
+  {
     "titleId": "PPSA37098_00",
     "conceptId": 10019173,
     "name": "Breath of Life",
     "contentId": "EP1661-PPSA37098_00-SYPS5BREATHOFLIF",
     "region": "EP",
     "publisherId": "EP1661"
+  },
+  {
+    "titleId": "PPSA37099_00",
+    "conceptId": 10019173,
+    "name": "Breath of Life",
+    "contentId": "JP1932-PPSA37099_00-SYPS5BREATHOFLIF",
+    "region": "JP",
+    "publisherId": "JP1932"
   },
   {
     "titleId": "PPSA37100_00",
@@ -567122,10 +567194,10 @@
   {
     "titleId": "PPSA37324_00",
     "conceptId": 10018081,
-    "name": "The Great Villainess: Strategy of Lily",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "The Great Villainess: Strategy of Lily Digital Artworks & Music Player",
+    "contentId": "UB0527-PPSA37324_00-0308971928743277",
+    "region": "UB",
+    "publisherId": "UB0527"
   },
   {
     "titleId": "PPSA37329_00",
@@ -567864,6 +567936,14 @@
     "publisherId": "UP1564"
   },
   {
+    "titleId": "PPSA37535_00",
+    "conceptId": 10019434,
+    "name": "Survival Machine",
+    "contentId": "EP1549-PPSA37535_00-0298786722916984",
+    "region": "EP",
+    "publisherId": "EP1549"
+  },
+  {
     "titleId": "PPSA37537_00",
     "conceptId": 10019436,
     "name": "Zombie Graveyard Simulator",
@@ -567876,6 +567956,14 @@
     "conceptId": 10019436,
     "name": "Zombie Graveyard Simulator",
     "contentId": "UP1564-PPSA37538_00-0749982941176206",
+    "region": "UP",
+    "publisherId": "UP1564"
+  },
+  {
+    "titleId": "PPSA37539_00",
+    "conceptId": 10019434,
+    "name": "Survival Machine",
+    "contentId": "UP1564-PPSA37539_00-0804420907591253",
     "region": "UP",
     "publisherId": "UP1564"
   },
@@ -571224,6 +571312,14 @@
     "publisherId": "JP4684"
   },
   {
+    "titleId": "PPSA38730_00",
+    "conceptId": 10019493,
+    "name": "Fate/EXTRA Record PS4 & PS5",
+    "contentId": null,
+    "region": "UP",
+    "publisherId": "UP1023"
+  },
+  {
     "titleId": "PPSA38737_00",
     "conceptId": 10019084,
     "name": "CRYMELIGHT Demo",
@@ -571282,10 +571378,10 @@
   {
     "titleId": "PPSA38770_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
+    "name": "Fate/EXTRA Record PS4 & PS5",
     "contentId": null,
-    "region": null,
-    "publisherId": null
+    "region": "EP",
+    "publisherId": "EP4492"
   },
   {
     "titleId": "PPSA38775_00",
@@ -572896,6 +572992,14 @@
     "publisherId": "UB0928"
   },
   {
+    "titleId": "PPSA39474_00",
+    "conceptId": 10020593,
+    "name": "Quadrillion Carrots",
+    "contentId": "EB2797-PPSA39474_00-0287265892221101",
+    "region": "EB",
+    "publisherId": "EB2797"
+  },
+  {
     "titleId": "PPSA39480_00",
     "conceptId": 10020596,
     "name": "Choice of Life - Floors",
@@ -572950,6 +573054,30 @@
     "contentId": "UP3252-PPSA39497_00-JANDUSOFT0000001",
     "region": "UP",
     "publisherId": "UP3252"
+  },
+  {
+    "titleId": "PPSA39499_00",
+    "conceptId": 10020603,
+    "name": "Batya in the Building: 10 Years Later",
+    "contentId": "EP6694-PPSA39499_00-HOVABATYA10PS5EU",
+    "region": "EP",
+    "publisherId": "EP6694"
+  },
+  {
+    "titleId": "PPSA39500_00",
+    "conceptId": 10020603,
+    "name": "Batya in the Building: 10 Years Later",
+    "contentId": "UP6695-PPSA39500_00-HOVABATYA10PS5NA",
+    "region": "UP",
+    "publisherId": "UP6695"
+  },
+  {
+    "titleId": "PPSA39502_00",
+    "conceptId": 10020603,
+    "name": "Batya in the Building: 10 Years Later",
+    "contentId": "HP6691-PPSA39502_00-HOVABATYA10PS5AS",
+    "region": "HP",
+    "publisherId": "HP6691"
   },
   {
     "titleId": "PPSA39538_00",
@@ -574050,10 +574178,10 @@
   {
     "titleId": "PPSA40203_00",
     "conceptId": 10019830,
-    "name": "Thief: The Dark Project Remastered",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
+    "contentId": "UP0182-PPSA40203_00-0474726963857090",
+    "region": "UP",
+    "publisherId": "UP0182"
   },
   {
     "titleId": "PPSA40204_00",
@@ -574704,6 +574832,14 @@
     "publisherId": "UP7552"
   },
   {
+    "titleId": "PPSA40629_00",
+    "conceptId": 10021311,
+    "name": "Wild West Miner Simulator",
+    "contentId": "UP1564-PPSA40629_00-0416506298241691",
+    "region": "UP",
+    "publisherId": "UP1564"
+  },
+  {
     "titleId": "PPSA40630_00",
     "conceptId": 10021311,
     "name": "Wild West Miner Simulator",
@@ -574870,6 +575006,14 @@
     "contentId": "UB1503-PPSA40716_00-0865125966660782",
     "region": "UB",
     "publisherId": "UB1503"
+  },
+  {
+    "titleId": "PPSA40717_00",
+    "conceptId": 10021091,
+    "name": "Jungle Shoot",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "PPSA40725_00",
@@ -575142,6 +575286,14 @@
     "contentId": "EB2797-PPSA41171_00-0369875855721074",
     "region": "EB",
     "publisherId": "EB2797"
+  },
+  {
+    "titleId": "PPSA41190_00",
+    "conceptId": 10021696,
+    "name": "Silly Fox Mini Golf",
+    "contentId": "UP7552-PPSA41190_00-0594865189518657",
+    "region": "UP",
+    "publisherId": "UP7552"
   },
   {
     "titleId": "PPSA41198_00",
