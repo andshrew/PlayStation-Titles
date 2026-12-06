@@ -212641,6 +212641,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA24863_00",
+    "conceptId": 10001616,
+    "name": "Strike Force 4 - Joint Ops",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA24868_00",
     "conceptId": 10001617,
     "name": "HardCube",
@@ -533056,7 +533067,7 @@
     "region": "HB",
     "publisherId": "HB2875",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -533940,6 +533951,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60506_00",
+    "conceptId": 10021801,
+    "name": "Mistkeeper",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60507_00",
     "conceptId": 234377,
     "name": "Yooka-Laylee and the Impossible Lair",
@@ -534108,6 +534130,17 @@
     "titleId": "CUSA60539_00",
     "conceptId": 10021869,
     "name": "Pro Blackjack",
+    "contentId": "UP7552-CUSA60539_00-0545296394394623",
+    "region": "UP",
+    "publisherId": "UP7552",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60541_00",
+    "conceptId": 10021877,
+    "name": "Neverwake",
     "contentId": null,
     "region": null,
     "publisherId": null,

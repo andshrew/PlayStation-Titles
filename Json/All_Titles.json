@@ -154648,6 +154648,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA24863_00",
+    "conceptId": 10001616,
+    "name": "Strike Force 4 - Joint Ops",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA24868_00",
     "conceptId": 10001617,
     "name": "HardCube",
@@ -388320,6 +388328,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60506_00",
+    "conceptId": 10021801,
+    "name": "Mistkeeper",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60507_00",
     "conceptId": 234377,
     "name": "Yooka-Laylee and the Impossible Lair",
@@ -388443,6 +388459,14 @@
     "titleId": "CUSA60539_00",
     "conceptId": 10021869,
     "name": "Pro Blackjack",
+    "contentId": "UP7552-CUSA60539_00-0545296394394623",
+    "region": "UP",
+    "publisherId": "UP7552"
+  },
+  {
+    "titleId": "CUSA60541_00",
+    "conceptId": 10021877,
+    "name": "Neverwake",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -433763,7 +433787,7 @@
     "titleId": "PPSA09825_00",
     "conceptId": 10005976,
     "name": "Gothic 1 Remake",
-    "contentId": null,
+    "contentId": "JP2880-PPSA09825_00-GOTHIC1REMAKE000",
     "region": "JP",
     "publisherId": "JP2880"
   },
@@ -459430,6 +459454,14 @@
     "contentId": "JP5432-PPSA16188_00-0460893587707410",
     "region": "JP",
     "publisherId": "JP5432"
+  },
+  {
+    "titleId": "PPSA16190_00",
+    "conceptId": 10008262,
+    "name": "Star Trucker",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "PPSA16191_00",
@@ -567043,9 +567075,9 @@
     "titleId": "PPSA37282_00",
     "conceptId": 10019283,
     "name": "Light Up The Town",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB2312-PPSA37282_00-0066213599420396",
+    "region": "UB",
+    "publisherId": "UB2312"
   },
   {
     "titleId": "PPSA37284_00",
@@ -574592,6 +574624,14 @@
     "publisherId": "EP4173"
   },
   {
+    "titleId": "PPSA40533_00",
+    "conceptId": 10021248,
+    "name": "Smartopus:IQ Quest",
+    "contentId": "HB2024-PPSA40533_00-0627009257353304",
+    "region": "HB",
+    "publisherId": "HB2024"
+  },
+  {
     "titleId": "PPSA40557_00",
     "conceptId": 10010658,
     "name": "Wreck the World",
@@ -575011,9 +575051,9 @@
     "titleId": "PPSA40717_00",
     "conceptId": 10021091,
     "name": "Jungle Shoot",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2875-PPSA40717_00-0772519991037117",
+    "region": "HB",
+    "publisherId": "HB2875"
   },
   {
     "titleId": "PPSA40725_00",
