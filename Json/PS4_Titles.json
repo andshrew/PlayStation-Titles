@@ -343390,12 +343390,12 @@
     "titleId": "CUSA39364_00",
     "conceptId": 10006867,
     "name": "Power The Light",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP7960-CUSA39364_00-9967195167535118",
+    "region": "EP",
+    "publisherId": "EP7960",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA39365_00",
@@ -343412,12 +343412,12 @@
     "titleId": "CUSA39366_00",
     "conceptId": 10006867,
     "name": "Power The Light",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HP7989-CUSA39366_00-5931213774730120",
+    "region": "HP",
+    "publisherId": "HP7989",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA39367_00",
@@ -515086,6 +515086,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA57959_00",
+    "conceptId": 10018071,
+    "name": "W4IFU Station",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA57960_00",
     "conceptId": 10018072,
     "name": "Deep Combat",
@@ -533038,6 +533049,50 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60315_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "UP7962-CUSA60315_00-0409338643206996",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60316_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "EP7960-CUSA60316_00-0040663331355786",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60317_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "JP7943-CUSA60317_00-0146803449295200",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60318_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "HP7989-CUSA60318_00-0987104068442801",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60321_00",
     "conceptId": 10014061,
     "name": "Panzer Dragoon Zwei: Remake",
@@ -533168,6 +533223,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60336_00",
+    "conceptId": 10021403,
+    "name": "Biomech Hell",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60339_00",
@@ -533382,12 +533448,12 @@
     "titleId": "CUSA60379_00",
     "conceptId": 10021441,
     "name": "Jeff Run",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2875-CUSA60379_00-0969754993283673",
+    "region": "HB",
+    "publisherId": "HB2875",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60381_00",
@@ -533558,6 +533624,17 @@
     "titleId": "CUSA60418_00",
     "conceptId": 10021550,
     "name": "Comunidad de Zombis",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60419_00",
+    "conceptId": 10021598,
+    "name": "Mille-Feuille Stolen Harvest",
     "contentId": null,
     "region": null,
     "publisherId": null,
