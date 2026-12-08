@@ -530775,12 +530775,12 @@
     "titleId": "CUSA59950_00",
     "conceptId": 10020352,
     "name": "Fix&Flip Dream House",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JB1941-CUSA59950_00-0596949927488671",
+    "region": "JB",
+    "publisherId": "JB1941",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59954_00",
@@ -533140,12 +533140,12 @@
     "titleId": "CUSA60325_00",
     "conceptId": 10021273,
     "name": "Troll Slayer",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2250-CUSA60325_00-0113621045773458",
+    "region": "HB",
+    "publisherId": "HB2250",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60328_00",
@@ -533452,7 +533452,7 @@
     "region": "HB",
     "publisherId": "HB2875",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -533973,6 +533973,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60479_00",
+    "conceptId": 10021573,
+    "name": "Dead Cute Closing Time: Zombies After Hours",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60480_00",
     "conceptId": 10021746,
     "name": "The Samurai Quest",
@@ -534284,6 +534295,17 @@
     "titleId": "CUSA60557_00",
     "conceptId": 10021919,
     "name": "Block & Blot: The Magical Misprint",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60564_00",
+    "conceptId": 10021840,
+    "name": "Haunted! But Sorted.",
     "contentId": null,
     "region": null,
     "publisherId": null,

@@ -386019,9 +386019,9 @@
     "titleId": "CUSA59950_00",
     "conceptId": 10020352,
     "name": "Fix&Flip Dream House",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB1941-CUSA59950_00-0596949927488671",
+    "region": "JB",
+    "publisherId": "JB1941"
   },
   {
     "titleId": "CUSA59954_00",
@@ -387739,9 +387739,9 @@
     "titleId": "CUSA60325_00",
     "conceptId": 10021273,
     "name": "Troll Slayer",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2250-CUSA60325_00-0113621045773458",
+    "region": "HB",
+    "publisherId": "HB2250"
   },
   {
     "titleId": "CUSA60328_00",
@@ -388344,6 +388344,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60479_00",
+    "conceptId": 10021573,
+    "name": "Dead Cute Closing Time: Zombies After Hours",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60480_00",
     "conceptId": 10021746,
     "name": "The Samurai Quest",
@@ -388571,6 +388579,14 @@
     "titleId": "CUSA60557_00",
     "conceptId": 10021919,
     "name": "Block & Blot: The Magical Misprint",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60564_00",
+    "conceptId": 10021840,
+    "name": "Haunted! But Sorted.",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -445286,6 +445302,22 @@
     "contentId": "HP6885-PPSA12571_00-0221467019453784",
     "region": "HP",
     "publisherId": "HP6885"
+  },
+  {
+    "titleId": "PPSA12574_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "JP7943-PPSA12574_00-0902216458152837",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "PPSA12575_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "HP7989-PPSA12575_00-0921989831139302",
+    "region": "HP",
+    "publisherId": "HP7989"
   },
   {
     "titleId": "PPSA12576_00",
@@ -505531,7 +505563,7 @@
     "titleId": "PPSA25406_00",
     "conceptId": 10012189,
     "name": "Attack on Titan 3",
-    "contentId": null,
+    "contentId": "JP0106-PPSA25406_00-APP052554D424C45",
     "region": "JP",
     "publisherId": "JP0106"
   },
@@ -505539,7 +505571,7 @@
     "titleId": "PPSA25408_00",
     "conceptId": 10012189,
     "name": "A.O.T. 3",
-    "contentId": null,
+    "contentId": "EP4108-PPSA25408_00-APP052554D424C45",
     "region": "EP",
     "publisherId": "EP4108"
   },
@@ -539411,7 +539443,7 @@
     "titleId": "PPSA31608_00",
     "conceptId": 10016017,
     "name": "Guns of Eschaton",
-    "contentId": null,
+    "contentId": "UB0874-PPSA31608_00-ESCHATONEDGEGAME",
     "region": "UB",
     "publisherId": "UB0874"
   },
@@ -573568,6 +573600,14 @@
     "publisherId": "EP5265"
   },
   {
+    "titleId": "PPSA39846_00",
+    "conceptId": 10009022,
+    "name": "ANANTA",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "PPSA39847_00",
     "conceptId": 10020778,
     "name": "LightQb",
@@ -573712,12 +573752,28 @@
     "publisherId": "UB0249"
   },
   {
+    "titleId": "PPSA39917_00",
+    "conceptId": 10020838,
+    "name": "Pizza Slice",
+    "contentId": "UP8448-PPSA39917_00-0489301916363512",
+    "region": "UP",
+    "publisherId": "UP8448"
+  },
+  {
     "titleId": "PPSA39918_00",
     "conceptId": 10012271,
     "name": "PLAYGROUND VR",
     "contentId": "EP6878-PPSA39918_00-PLAYGROUNDVR0000",
     "region": "EP",
     "publisherId": "EP6878"
+  },
+  {
+    "titleId": "PPSA39919_00",
+    "conceptId": 10015331,
+    "name": "Heidi's Legacy : Mountains Calling",
+    "contentId": null,
+    "region": "UB",
+    "publisherId": "UB1249"
   },
   {
     "titleId": "PPSA39921_00",
@@ -575136,6 +575192,14 @@
     "publisherId": "JP5441"
   },
   {
+    "titleId": "PPSA40727_00",
+    "conceptId": 10021273,
+    "name": "Troll Slayer",
+    "contentId": "HB2250-PPSA40727_00-0158944553490365",
+    "region": "HB",
+    "publisherId": "HB2250"
+  },
+  {
     "titleId": "PPSA40733_00",
     "conceptId": 10021378,
     "name": "Lethal Love",
@@ -575174,6 +575238,14 @@
     "contentId": "UB0249-PPSA40768_00-0924251234098286",
     "region": "UB",
     "publisherId": "UB0249"
+  },
+  {
+    "titleId": "PPSA40778_00",
+    "conceptId": 10016017,
+    "name": "Guns of Eschaton",
+    "contentId": "EB1069-PPSA40778_00-0872415354865712",
+    "region": "EB",
+    "publisherId": "EB1069"
   },
   {
     "titleId": "PPSA40780_00",
@@ -575222,6 +575294,14 @@
     "contentId": "UP7552-PPSA40809_00-0164396736182794",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA40815_00",
+    "conceptId": 10021430,
+    "name": "Ghost Keeper",
+    "contentId": "HB2894-PPSA40815_00-0870750519525791",
+    "region": "HB",
+    "publisherId": "HB2894"
   },
   {
     "titleId": "PPSA40842_00",
@@ -575372,6 +575452,14 @@
     "conceptId": 10021577,
     "name": "PROJECT POOL",
     "contentId": "HP7096-PPSA41049_00-0437937625618490",
+    "region": "HP",
+    "publisherId": "HP7096"
+  },
+  {
+    "titleId": "PPSA41084_00",
+    "conceptId": 10021588,
+    "name": "REDLAB",
+    "contentId": "HP7096-PPSA41084_00-0807149701320589",
     "region": "HP",
     "publisherId": "HP7096"
   },
