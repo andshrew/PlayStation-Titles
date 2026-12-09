@@ -531157,6 +531157,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60015_00",
+    "conceptId": 10020722,
+    "name": "Rune Axe",
+    "contentId": "UB0851-CUSA60015_00-PS4RUNEAXE000000",
+    "region": "UB",
+    "publisherId": "UB0851",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60019_00",
     "conceptId": 10020382,
     "name": "Isekai Rondo Otogi",
@@ -533258,6 +533269,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60341_00",
+    "conceptId": 10021416,
+    "name": "Alien Trilogy",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60346_00",
     "conceptId": 10021405,
     "name": "Cozy Christmas Jigsaw Puzzles",
@@ -533753,6 +533775,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60444_00",
+    "conceptId": 10021661,
+    "name": "Spellthief Erinn",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60445_00",
     "conceptId": 10021667,
     "name": "The Ghost of Solaris",
@@ -533921,12 +533954,12 @@
     "titleId": "CUSA60470_00",
     "conceptId": 10021734,
     "name": "Captain Tideborne and the Siren's Call",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB1620-CUSA60470_00-0256500353390852",
+    "region": "HB",
+    "publisherId": "HB1620",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60474_00",
@@ -534020,6 +534053,17 @@
     "titleId": "CUSA60498_00",
     "conceptId": 10016690,
     "name": "S.E.X. Project: Simulated Emotional Xenotech",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60501_00",
+    "conceptId": 10021795,
+    "name": "Too Many Gulls",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534152,6 +534196,17 @@
     "titleId": "CUSA60522_00",
     "conceptId": 10021856,
     "name": "Brawlmancer",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60524_00",
+    "conceptId": 10021858,
+    "name": "Operation Highjump: The Fall of Berlin",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534306,6 +534361,39 @@
     "titleId": "CUSA60564_00",
     "conceptId": 10021840,
     "name": "Haunted! But Sorted.",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60573_00",
+    "conceptId": 10021963,
+    "name": "CRAZY FISHING GUNS AND RODS",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60574_00",
+    "conceptId": 10010803,
+    "name": "Hyperspace Neptunia: Unlimited",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60575_00",
+    "conceptId": 10010803,
+    "name": "Hyperspace Neptunia: Unlimited",
     "contentId": null,
     "region": null,
     "publisherId": null,
