@@ -278663,6 +278663,28 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA31840_00",
+    "conceptId": 10002143,
+    "name": "Imperium Romanum II",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA31841_00",
+    "conceptId": 10002143,
+    "name": "Imperium Romanum II",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA31843_00",
     "conceptId": 10004345,
     "name": "Mages and Treasures",
@@ -515825,13 +515847,13 @@
   {
     "titleId": "CUSA58044_00",
     "conceptId": 10018143,
-    "name": "Last Battalion Defense",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Last Batallion Defense",
+    "contentId": "HB2024-CUSA58044_00-0828175436804790",
+    "region": "HB",
+    "publisherId": "HB2024",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA58045_00",
@@ -519911,7 +519933,7 @@
     "region": "EP",
     "publisherId": "EP0896",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -527684,12 +527706,12 @@
     "titleId": "CUSA59481_00",
     "conceptId": 10019763,
     "name": "Dancin' Divas",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2005-CUSA59481_00-DANCINDIVAS00000",
+    "region": "UP",
+    "publisherId": "UP2005",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59483_00",
@@ -528553,12 +528575,12 @@
     "titleId": "CUSA59616_00",
     "conceptId": 10019757,
     "name": "Aeruta",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JP7583-CUSA59616_00-0023643582307874",
+    "region": "JP",
+    "publisherId": "JP7583",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59619_00",
@@ -529564,24 +529586,24 @@
   {
     "titleId": "CUSA59765_00",
     "conceptId": 10020196,
-    "name": "TRINEA",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "\u30c8\u30ea\u30cd\u30a2",
+    "contentId": "UP7745-CUSA59765_00-0115691833983455",
+    "region": "UP",
+    "publisherId": "UP7745",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59766_00",
     "conceptId": 10020197,
-    "name": "SONG MASTER",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "\u30bd\u30f3\u30b0\u30de\u30b9\u30bf\u30fc",
+    "contentId": "UP7745-CUSA59766_00-0427538615666735",
+    "region": "UP",
+    "publisherId": "UP7745",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59767_00",
@@ -530904,6 +530926,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA59966_00",
+    "conceptId": 10020509,
+    "name": "DUNGEON ARTIFACT",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA59968_00",
     "conceptId": 10020616,
     "name": "4096 Space Traders Era",
@@ -531718,12 +531751,23 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60107_00",
+    "conceptId": 10020943,
+    "name": "Arcade Archives SPACE CHASER",
+    "contentId": "JP0571-CUSA60107_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60108_00",
     "conceptId": 10016334,
     "name": "A Tower Full of Cats",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JP1392-CUSA60108_00-ATOWERFULLOFCATS",
+    "region": "JP",
+    "publisherId": "JP1392",
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
@@ -532109,6 +532153,17 @@
     "contentId": "EP1549-CUSA60173_00-0761475801781395",
     "region": "EP",
     "publisherId": "EP1549",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60174_00",
+    "conceptId": 10021149,
+    "name": "Race Condition",
+    "contentId": "HB2226-CUSA60174_00-0311601452940886",
+    "region": "HB",
+    "publisherId": "HB2226",
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
@@ -532712,6 +532767,50 @@
     "conceptId": 10021278,
     "name": "Snowball Sumo",
     "contentId": "HP7989-CUSA60242_00-0124027254049772",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60243_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "UP7962-CUSA60243_00-0065040484722499",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60244_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "EP7960-CUSA60244_00-0854502238572858",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60245_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "JP7943-CUSA60245_00-0836149432737374",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60246_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "HP7989-CUSA60246_00-0023474020540865",
     "region": "HP",
     "publisherId": "HP7989",
     "psVR": null,
@@ -533357,6 +533456,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60358_00",
+    "conceptId": 10020509,
+    "name": "DUNGEON ARTIFACT",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60359_00",
     "conceptId": 10020280,
     "name": "Cat Over Here!",
@@ -533421,6 +533531,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60371_00",
+    "conceptId": 10021491,
+    "name": "Foxy Fell In A Dungeon",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60374_00",
@@ -533513,13 +533634,13 @@
   {
     "titleId": "CUSA60387_00",
     "conceptId": 10021514,
-    "name": "Ultramarinos Simulator: A Village Shop Tycoon",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Ultramarinos Simulator",
+    "contentId": "UB1503-CUSA60387_00-0174267999714206",
+    "region": "UB",
+    "publisherId": "UB1503",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60389_00",
@@ -533619,6 +533740,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60404_00",
+    "conceptId": 10021555,
+    "name": "Walter Walnut",
+    "contentId": "HB2226-CUSA60404_00-0600949761423469",
+    "region": "HB",
+    "publisherId": "HB2226",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60406_00",
@@ -533866,12 +533998,12 @@
     "titleId": "CUSA60457_00",
     "conceptId": 10021699,
     "name": "Mothergraft",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB0111-CUSA60457_00-0854426762677549",
+    "region": "UB",
+    "publisherId": "UB0111",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60458_00",
@@ -534204,6 +534336,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60523_00",
+    "conceptId": 10021858,
+    "name": "Operation Highjump: The Fall of Berlin",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60524_00",
     "conceptId": 10021858,
     "name": "Operation Highjump: The Fall of Berlin",
@@ -534284,6 +534427,17 @@
     "titleId": "CUSA60541_00",
     "conceptId": 10021877,
     "name": "Neverwake",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60544_00",
+    "conceptId": 10021900,
+    "name": "Numora.EX",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534394,6 +534548,17 @@
     "titleId": "CUSA60575_00",
     "conceptId": 10010803,
     "name": "Hyperspace Neptunia: Unlimited",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60579_00",
+    "conceptId": 10021987,
+    "name": "Dark Harvest",
     "contentId": null,
     "region": null,
     "publisherId": null,

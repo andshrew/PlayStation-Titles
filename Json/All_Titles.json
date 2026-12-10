@@ -202664,6 +202664,22 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA31840_00",
+    "conceptId": 10002143,
+    "name": "Imperium Romanum II",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA31841_00",
+    "conceptId": 10002143,
+    "name": "Imperium Romanum II",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA31843_00",
     "conceptId": 10004345,
     "name": "Mages and Treasures",
@@ -375146,10 +375162,10 @@
   {
     "titleId": "CUSA58044_00",
     "conceptId": 10018143,
-    "name": "Last Battalion Defense",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Last Batallion Defense",
+    "contentId": "HB2024-CUSA58044_00-0828175436804790",
+    "region": "HB",
+    "publisherId": "HB2024"
   },
   {
     "titleId": "CUSA58045_00",
@@ -383771,9 +383787,9 @@
     "titleId": "CUSA59481_00",
     "conceptId": 10019763,
     "name": "Dancin' Divas",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP2005-CUSA59481_00-DANCINDIVAS00000",
+    "region": "UP",
+    "publisherId": "UP2005"
   },
   {
     "titleId": "CUSA59483_00",
@@ -384403,9 +384419,9 @@
     "titleId": "CUSA59616_00",
     "conceptId": 10019757,
     "name": "Aeruta",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JP7583-CUSA59616_00-0023643582307874",
+    "region": "JP",
+    "publisherId": "JP7583"
   },
   {
     "titleId": "CUSA59619_00",
@@ -385138,18 +385154,18 @@
   {
     "titleId": "CUSA59765_00",
     "conceptId": 10020196,
-    "name": "TRINEA",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "\u30c8\u30ea\u30cd\u30a2",
+    "contentId": "UP7745-CUSA59765_00-0115691833983455",
+    "region": "UP",
+    "publisherId": "UP7745"
   },
   {
     "titleId": "CUSA59766_00",
     "conceptId": 10020197,
-    "name": "SONG MASTER",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "\u30bd\u30f3\u30b0\u30de\u30b9\u30bf\u30fc",
+    "contentId": "UP7745-CUSA59766_00-0427538615666735",
+    "region": "UP",
+    "publisherId": "UP7745"
   },
   {
     "titleId": "CUSA59767_00",
@@ -386112,6 +386128,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA59966_00",
+    "conceptId": 10020509,
+    "name": "DUNGEON ARTIFACT",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA59968_00",
     "conceptId": 10020616,
     "name": "4096 Space Traders Era",
@@ -386704,12 +386728,20 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60107_00",
+    "conceptId": 10020943,
+    "name": "Arcade Archives SPACE CHASER",
+    "contentId": "JP0571-CUSA60107_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
+  },
+  {
     "titleId": "CUSA60108_00",
     "conceptId": 10016334,
     "name": "A Tower Full of Cats",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JP1392-CUSA60108_00-ATOWERFULLOFCATS",
+    "region": "JP",
+    "publisherId": "JP1392"
   },
   {
     "titleId": "CUSA60110_00",
@@ -386990,6 +387022,14 @@
     "contentId": "EP1549-CUSA60173_00-0761475801781395",
     "region": "EP",
     "publisherId": "EP1549"
+  },
+  {
+    "titleId": "CUSA60174_00",
+    "conceptId": 10021149,
+    "name": "Race Condition",
+    "contentId": "HB2226-CUSA60174_00-0311601452940886",
+    "region": "HB",
+    "publisherId": "HB2226"
   },
   {
     "titleId": "CUSA60176_00",
@@ -387428,6 +387468,38 @@
     "conceptId": 10021278,
     "name": "Snowball Sumo",
     "contentId": "HP7989-CUSA60242_00-0124027254049772",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
+    "titleId": "CUSA60243_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "UP7962-CUSA60243_00-0065040484722499",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "CUSA60244_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "EP7960-CUSA60244_00-0854502238572858",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA60245_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "JP7943-CUSA60245_00-0836149432737374",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "CUSA60246_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "HP7989-CUSA60246_00-0023474020540865",
     "region": "HP",
     "publisherId": "HP7989"
   },
@@ -387896,6 +387968,14 @@
     "publisherId": "UP7552"
   },
   {
+    "titleId": "CUSA60358_00",
+    "conceptId": 10020509,
+    "name": "DUNGEON ARTIFACT",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60359_00",
     "conceptId": 10020280,
     "name": "Cat Over Here!",
@@ -387942,6 +388022,14 @@
     "contentId": "EP2919-CUSA60370_00-0373630558061340",
     "region": "EP",
     "publisherId": "EP2919"
+  },
+  {
+    "titleId": "CUSA60371_00",
+    "conceptId": 10021491,
+    "name": "Foxy Fell In A Dungeon",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA60374_00",
@@ -388010,10 +388098,10 @@
   {
     "titleId": "CUSA60387_00",
     "conceptId": 10021514,
-    "name": "Ultramarinos Simulator: A Village Shop Tycoon",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Ultramarinos Simulator",
+    "contentId": "UB1503-CUSA60387_00-0174267999714206",
+    "region": "UB",
+    "publisherId": "UB1503"
   },
   {
     "titleId": "CUSA60389_00",
@@ -388086,6 +388174,14 @@
     "contentId": null,
     "region": null,
     "publisherId": null
+  },
+  {
+    "titleId": "CUSA60404_00",
+    "conceptId": 10021555,
+    "name": "Walter Walnut",
+    "contentId": "HB2226-CUSA60404_00-0600949761423469",
+    "region": "HB",
+    "publisherId": "HB2226"
   },
   {
     "titleId": "CUSA60406_00",
@@ -388267,9 +388363,9 @@
     "titleId": "CUSA60457_00",
     "conceptId": 10021699,
     "name": "Mothergraft",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB0111-CUSA60457_00-0854426762677549",
+    "region": "UB",
+    "publisherId": "UB0111"
   },
   {
     "titleId": "CUSA60458_00",
@@ -388512,6 +388608,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60523_00",
+    "conceptId": 10021858,
+    "name": "Operation Highjump: The Fall of Berlin",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60524_00",
     "conceptId": 10021858,
     "name": "Operation Highjump: The Fall of Berlin",
@@ -388571,6 +388675,14 @@
     "titleId": "CUSA60541_00",
     "conceptId": 10021877,
     "name": "Neverwake",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60544_00",
+    "conceptId": 10021900,
+    "name": "Numora.EX",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -388651,6 +388763,14 @@
     "titleId": "CUSA60575_00",
     "conceptId": 10010803,
     "name": "Hyperspace Neptunia: Unlimited",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60579_00",
+    "conceptId": 10021987,
+    "name": "Dark Harvest",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -445368,6 +445488,14 @@
     "publisherId": "HP6885"
   },
   {
+    "titleId": "PPSA12573_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "EP7960-PPSA12573_00-0670571913606868",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
     "titleId": "PPSA12574_00",
     "conceptId": 10006939,
     "name": "Snail Sprint",
@@ -481118,6 +481246,14 @@
     "contentId": "JP0089-PPSA20594_00-0444616408594452",
     "region": "JP",
     "publisherId": "JP0089"
+  },
+  {
+    "titleId": "PPSA20595_00",
+    "conceptId": 10009959,
+    "name": "Aeterna Lucis",
+    "contentId": "UP7013-PPSA20595_00-XXXXXXXXXXXXXXXX",
+    "region": "UP",
+    "publisherId": "UP7013"
   },
   {
     "titleId": "PPSA20597_00",
@@ -551976,6 +552112,14 @@
     "publisherId": "HB1939"
   },
   {
+    "titleId": "PPSA34017_00",
+    "conceptId": 10017335,
+    "name": "Ninja Baseball League-Man: Bases Loaded",
+    "contentId": "JP1091-PPSA34017_00-2026090101000000",
+    "region": "JP",
+    "publisherId": "JP1091"
+  },
+  {
     "titleId": "PPSA34026_00",
     "conceptId": 10017344,
     "name": "Plaguetrix",
@@ -553398,6 +553542,14 @@
     "contentId": "HP8462-PPSA34285_00-0118971055616134",
     "region": "HP",
     "publisherId": "HP8462"
+  },
+  {
+    "titleId": "PPSA34286_00",
+    "conceptId": 10016692,
+    "name": "GG-Party",
+    "contentId": "JB1947-PPSA34286_00-0154091482626031",
+    "region": "JB",
+    "publisherId": "JB1947"
   },
   {
     "titleId": "PPSA34289_00",
@@ -557214,6 +557366,14 @@
     "contentId": "UP3181-PPSA34957_00-0743130099167656",
     "region": "UP",
     "publisherId": "UP3181"
+  },
+  {
+    "titleId": "PPSA34958_00",
+    "conceptId": 10016381,
+    "name": "\u30b9\u30fc\u30d1\u30fc\u30c0\u30f3\u30ac\u30f3\u30ed\u30f3\u30d1\uff12\u00d7\uff12",
+    "contentId": null,
+    "region": "JP",
+    "publisherId": "JP0365"
   },
   {
     "titleId": "PPSA34959_00",
@@ -561270,6 +561430,38 @@
     "contentId": null,
     "region": null,
     "publisherId": null
+  },
+  {
+    "titleId": "PPSA35895_00",
+    "conceptId": 232664,
+    "name": "Ancestors",
+    "contentId": "UB1599-PPSA35895_00-ANCESTORSODYSSEY",
+    "region": "UB",
+    "publisherId": "UB1599"
+  },
+  {
+    "titleId": "PPSA35896_00",
+    "conceptId": 232664,
+    "name": "Ancestors",
+    "contentId": "EB1794-PPSA35896_00-ANCESTORSODYSSEY",
+    "region": "EB",
+    "publisherId": "EB1794"
+  },
+  {
+    "titleId": "PPSA35897_00",
+    "conceptId": 232664,
+    "name": "Ancestors",
+    "contentId": "JB1538-PPSA35897_00-ANCESTORSODYSSEY",
+    "region": "JB",
+    "publisherId": "JB1538"
+  },
+  {
+    "titleId": "PPSA35898_00",
+    "conceptId": 232664,
+    "name": "Ancestors",
+    "contentId": "HB1567-PPSA35898_00-ANCESTORSODYSSEY",
+    "region": "HB",
+    "publisherId": "HB1567"
   },
   {
     "titleId": "PPSA35899_00",
@@ -568256,6 +568448,14 @@
     "publisherId": "EP6556"
   },
   {
+    "titleId": "PPSA37560_00",
+    "conceptId": 10019449,
+    "name": "Machine Mind",
+    "contentId": "EP4287-PPSA37560_00-XXXXXXXXXXXXXXXX",
+    "region": "EP",
+    "publisherId": "EP4287"
+  },
+  {
     "titleId": "PPSA37563_00",
     "conceptId": 10002861,
     "name": "Marvel's Wolverine",
@@ -568398,6 +568598,14 @@
     "contentId": "UB0008-PPSA37592_00-0391489370675498",
     "region": "UB",
     "publisherId": "UB0008"
+  },
+  {
+    "titleId": "PPSA37593_00",
+    "conceptId": 10019426,
+    "name": "Shikhondo: BluePieta",
+    "contentId": "JP0287-PPSA37593_00-BLUEPIETA0000000",
+    "region": "JP",
+    "publisherId": "JP0287"
   },
   {
     "titleId": "PPSA37594_00",
@@ -569936,6 +570144,14 @@
     "publisherId": "EP6880"
   },
   {
+    "titleId": "PPSA38049_00",
+    "conceptId": 10019163,
+    "name": "Wish Upon A Llama",
+    "contentId": "UP5223-PPSA38049_00-WISHONLLAMAPS5WW",
+    "region": "UP",
+    "publisherId": "UP5223"
+  },
+  {
     "titleId": "PPSA38052_00",
     "conceptId": 10019740,
     "name": "SlipVector",
@@ -570108,6 +570324,14 @@
     "conceptId": 10019775,
     "name": "Console Archives ELEVATOR ACTION",
     "contentId": "JP0571-PPSA38099_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
+  },
+  {
+    "titleId": "PPSA38101_00",
+    "conceptId": 10019777,
+    "name": "Console Archives FRONT LINE",
+    "contentId": "JP0571-PPSA38101_00-HAMPRDC000000001",
     "region": "JP",
     "publisherId": "JP0571"
   },
@@ -571240,6 +571464,14 @@
     "publisherId": "HB1069"
   },
   {
+    "titleId": "PPSA38586_00",
+    "conceptId": 10020079,
+    "name": "Parcel Simulator",
+    "contentId": "EP8921-PPSA38586_00-PARCELSIMULATOR0",
+    "region": "EP",
+    "publisherId": "EP8921"
+  },
+  {
     "titleId": "PPSA38590_00",
     "conceptId": 10019719,
     "name": "Medieval Quest",
@@ -571792,6 +572024,30 @@
     "publisherId": "UP3643"
   },
   {
+    "titleId": "PPSA38817_00",
+    "conceptId": 10020195,
+    "name": "\u30d5\u30a7\u30fc\u30c0 The Emblem of Justice",
+    "contentId": "UP7745-PPSA38817_00-0057603301681461",
+    "region": "UP",
+    "publisherId": "UP7745"
+  },
+  {
+    "titleId": "PPSA38818_00",
+    "conceptId": 10020196,
+    "name": "\u30c8\u30ea\u30cd\u30a2",
+    "contentId": "UP7745-PPSA38818_00-0735620514093957",
+    "region": "UP",
+    "publisherId": "UP7745"
+  },
+  {
+    "titleId": "PPSA38819_00",
+    "conceptId": 10020197,
+    "name": "\u30bd\u30f3\u30b0\u30de\u30b9\u30bf\u30fc",
+    "contentId": "UP7745-PPSA38819_00-0990047680055810",
+    "region": "UP",
+    "publisherId": "UP7745"
+  },
+  {
     "titleId": "PPSA38829_00",
     "conceptId": 10020201,
     "name": "Mirrors of Deception: The Silver Peaks Secret",
@@ -572022,6 +572278,14 @@
     "contentId": "EP7357-PPSA38905_00-0371737600504939",
     "region": "EP",
     "publisherId": "EP7357"
+  },
+  {
+    "titleId": "PPSA38906_00",
+    "conceptId": 10018143,
+    "name": "Last Battalion Defense",
+    "contentId": "HB2024-PPSA38906_00-0319146437739066",
+    "region": "HB",
+    "publisherId": "HB2024"
   },
   {
     "titleId": "PPSA38914_00",
@@ -572544,6 +572808,14 @@
     "publisherId": "UB0190"
   },
   {
+    "titleId": "PPSA39124_00",
+    "conceptId": 10017335,
+    "name": "Ninja Baseball League-Man: Bases Loaded",
+    "contentId": "HP5035-PPSA39124_00-2026090701000000",
+    "region": "HP",
+    "publisherId": "HP5035"
+  },
+  {
     "titleId": "PPSA39129_00",
     "conceptId": 10017650,
     "name": "Trails in the Sky 2nd Chapter Demo",
@@ -572934,6 +573206,14 @@
     "contentId": "UP2154-PPSA39326_00-0567159384498331",
     "region": "UP",
     "publisherId": "UP2154"
+  },
+  {
+    "titleId": "PPSA39344_00",
+    "conceptId": 10020511,
+    "name": "Arcade Archives 2 FRONT LINE",
+    "contentId": "JP0571-PPSA39344_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
   },
   {
     "titleId": "PPSA39354_00",
@@ -574200,6 +574480,14 @@
     "publisherId": "EP6853"
   },
   {
+    "titleId": "PPSA40038_00",
+    "conceptId": 10016334,
+    "name": "A Tower Full of Cats",
+    "contentId": "JP1392-PPSA40038_00-ATOWERFULLOFCATS",
+    "region": "JP",
+    "publisherId": "JP1392"
+  },
+  {
     "titleId": "PPSA40045_00",
     "conceptId": 10020771,
     "name": "Manga Studio Tycoon",
@@ -574254,6 +574542,14 @@
     "contentId": "EP8975-PPSA40070_00-0561566348516212",
     "region": "EP",
     "publisherId": "EP8975"
+  },
+  {
+    "titleId": "PPSA40074_00",
+    "conceptId": 10020943,
+    "name": "Arcade Archives 2 SPACE CHASER",
+    "contentId": "JP0571-PPSA40074_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
   },
   {
     "titleId": "PPSA40078_00",
@@ -575056,6 +575352,38 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "PPSA40581_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "UP7962-PPSA40581_00-0588060044914530",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "PPSA40582_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "EP7960-PPSA40582_00-0565317448240216",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "PPSA40583_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "JP7943-PPSA40583_00-0818695151279151",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "PPSA40584_00",
+    "conceptId": 10021279,
+    "name": "Pond Bloom",
+    "contentId": "HP7989-PPSA40584_00-0050581350820065",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "PPSA40597_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -575488,6 +575816,14 @@
     "publisherId": "EP3877"
   },
   {
+    "titleId": "PPSA40920_00",
+    "conceptId": 10021488,
+    "name": "I Am Cat: Vacation",
+    "contentId": "UB1027-PPSA40920_00-IAMCATVACATION00",
+    "region": "UB",
+    "publisherId": "UB1027"
+  },
+  {
     "titleId": "PPSA40936_00",
     "conceptId": 10021441,
     "name": "Jeff Run",
@@ -575670,5 +576006,13 @@
     "contentId": "HB1620-PPSA41227_00-0157150929797248",
     "region": "HB",
     "publisherId": "HB1620"
+  },
+  {
+    "titleId": "PPSA41252_00",
+    "conceptId": 10021753,
+    "name": "One Dig Deeper",
+    "contentId": "HB2962-PPSA41252_00-0756682003866568",
+    "region": "HB",
+    "publisherId": "HB2962"
   }
 ]
