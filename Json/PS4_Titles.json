@@ -278685,6 +278685,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA31842_00",
+    "conceptId": 10002143,
+    "name": "Imperium Romanum II",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA31843_00",
     "conceptId": 10004345,
     "name": "Mages and Treasures",
@@ -299533,12 +299544,12 @@
     "titleId": "CUSA34013_00",
     "conceptId": 10005201,
     "name": "Quartet",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP6221-CUSA34013_00-8145955259167228",
+    "region": "UP",
+    "publisherId": "UP6221",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA34014_00",
@@ -378216,6 +378227,50 @@
     "titleId": "CUSA44140_00",
     "conceptId": 10008749,
     "name": "Space Adventure Cobra - The Awakening",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA44141_00",
+    "conceptId": 10008750,
+    "name": "Storyteller: Special Edition",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA44142_00",
+    "conceptId": 10008750,
+    "name": "Storyteller: Special Edition",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA44143_00",
+    "conceptId": 10008750,
+    "name": "Storyteller: Special Edition",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA44144_00",
+    "conceptId": 10008750,
+    "name": "Storyteller: Special Edition",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -527593,6 +527648,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA59466_00",
+    "conceptId": 10019163,
+    "name": "Wish Upon A Llama",
+    "contentId": "UP5223-CUSA59466_00-WISHONLLAMAPS4WW",
+    "region": "UP",
+    "publisherId": "UP5223",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA59467_00",
     "conceptId": 10019739,
     "name": "Nubby's Number Factory",
@@ -529575,13 +529641,13 @@
   {
     "titleId": "CUSA59764_00",
     "conceptId": 10020195,
-    "name": "SUPER YANOMAN COLLECTION",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "\u30d5\u30a7\u30fc\u30c0 The Emblem of Justice",
+    "contentId": "UP7745-CUSA59764_00-0479908995271151",
+    "region": "UP",
+    "publisherId": "UP7745",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59765_00",
@@ -530434,12 +530500,12 @@
     "titleId": "CUSA59902_00",
     "conceptId": 10020479,
     "name": "Golf Orbit",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2833-CUSA59902_00-2000000000000000",
+    "region": "UP",
+    "publisherId": "UP2833",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59907_00",
@@ -530533,12 +530599,12 @@
     "titleId": "CUSA59919_00",
     "conceptId": 10020515,
     "name": "Full Throttle all American Racing",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP0896-CUSA59919_00-FULLTHROTTLERATG",
+    "region": "EP",
+    "publisherId": "EP0896",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59922_00",
@@ -530904,6 +530970,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA59963_00",
+    "conceptId": 10020610,
+    "name": "Fubo",
+    "contentId": "HP7742-CUSA59963_00-PS4FUBOUS0000000",
+    "region": "HP",
+    "publisherId": "HP7742",
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA59964_00",
     "conceptId": 10013608,
     "name": "Cthulhu Mythos ADV Lunatic Whispers & The Isle Of Ubohoth",
@@ -531221,6 +531298,28 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60024_00",
+    "conceptId": 10020610,
+    "name": "Fubo",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60025_00",
+    "conceptId": 10020610,
+    "name": "Fubo",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60027_00",
@@ -531770,6 +531869,17 @@
     "publisherId": "JP1392",
     "psVR": null,
     "pS4Pro": null,
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60109_00",
+    "conceptId": 10020945,
+    "name": "Hero Making Tycoon",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
     "pS5BackCompat": null
   },
   {
@@ -532007,6 +532117,28 @@
     "titleId": "CUSA60147_00",
     "conceptId": 10021070,
     "name": "Spooker",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60150_00",
+    "conceptId": 10021080,
+    "name": "The Preservation District",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60151_00",
+    "conceptId": 10021080,
+    "name": "The Preservation District",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -533775,6 +533907,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60413_00",
+    "conceptId": 10021590,
+    "name": "Echoes of Dread",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60418_00",
     "conceptId": 10021550,
     "name": "Comunidad de Zombis",
@@ -534512,6 +534655,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60559_00",
+    "conceptId": 10021936,
+    "name": "Nitro Drift Racer",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60564_00",
     "conceptId": 10021840,
     "name": "Haunted! But Sorted.",
@@ -534559,6 +534713,17 @@
     "titleId": "CUSA60579_00",
     "conceptId": 10021987,
     "name": "Dark Harvest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60588_00",
+    "conceptId": 10022010,
+    "name": "Potato Cleaner Simulator",
     "contentId": null,
     "region": null,
     "publisherId": null,
