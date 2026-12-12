@@ -56576,6 +56576,14 @@
     "publisherId": "HP6885"
   },
   {
+    "titleId": "PPSA12572_00",
+    "conceptId": 10006939,
+    "name": "Snail Sprint",
+    "contentId": "UP7962-PPSA12572_00-0276076282804070",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
     "titleId": "PPSA12573_00",
     "conceptId": 10006939,
     "name": "Snail Sprint",
@@ -123096,6 +123104,14 @@
     "publisherId": "UP1003"
   },
   {
+    "titleId": "PPSA26526_00",
+    "conceptId": 10012907,
+    "name": "Spyro: A Realm Beyond\u2122 - Digital Deluxe Edition",
+    "contentId": null,
+    "region": "UP",
+    "publisherId": "UP0002"
+  },
+  {
     "titleId": "PPSA26528_00",
     "conceptId": 10012908,
     "name": "Code Violet",
@@ -132142,6 +132158,14 @@
     "contentId": null,
     "region": null,
     "publisherId": null
+  },
+  {
+    "titleId": "PPSA28077_00",
+    "conceptId": 10013912,
+    "name": "Wigged Out",
+    "contentId": "UB0499-PPSA28077_00-0524742694999251",
+    "region": "UB",
+    "publisherId": "UB0499"
   },
   {
     "titleId": "PPSA28078_00",
@@ -160072,6 +160096,14 @@
     "publisherId": "HB0876"
   },
   {
+    "titleId": "PPSA33325_00",
+    "conceptId": 10015692,
+    "name": "Silver Palace",
+    "contentId": "UB1822-PPSA33325_00-0451717124780584",
+    "region": "UB",
+    "publisherId": "UB1822"
+  },
+  {
     "titleId": "PPSA33327_00",
     "conceptId": 10010175,
     "name": "Panty Party Perfect",
@@ -183259,9 +183291,9 @@
     "titleId": "PPSA38842_00",
     "conceptId": 10020206,
     "name": "Aetherfall",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP7578-PPSA38842_00-0327318226467931",
+    "region": "UP",
+    "publisherId": "UP7578"
   },
   {
     "titleId": "PPSA38843_00",
@@ -184520,6 +184552,22 @@
     "publisherId": "JB2357"
   },
   {
+    "titleId": "PPSA39418_00",
+    "conceptId": 10005176,
+    "name": "Monster Hunter Wilds: Ascendance Beta test",
+    "contentId": "UP0102-PPSA39418_00-OBT0000000000000",
+    "region": "UP",
+    "publisherId": "UP0102"
+  },
+  {
+    "titleId": "PPSA39419_00",
+    "conceptId": 10005176,
+    "name": "Monster Hunter Wilds: Ascendance Beta test",
+    "contentId": "HP0102-PPSA39419_00-OBT0000000000000",
+    "region": "HP",
+    "publisherId": "HP0102"
+  },
+  {
     "titleId": "PPSA39420_00",
     "conceptId": 10020557,
     "name": "Arcade Archives 2 TX-1 V.8",
@@ -184830,6 +184878,14 @@
     "contentId": "UP7552-PPSA39552_00-0954067546972854",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA39555_00",
+    "conceptId": 10020620,
+    "name": "I Am Jesus Christ",
+    "contentId": "EP1549-PPSA39555_00-PLWCHRIST0000001",
+    "region": "EP",
+    "publisherId": "EP1549"
   },
   {
     "titleId": "PPSA39559_00",
@@ -186192,6 +186248,14 @@
     "publisherId": "EP3111"
   },
   {
+    "titleId": "PPSA40382_00",
+    "conceptId": 10019480,
+    "name": "CLUTCH",
+    "contentId": null,
+    "region": "EP",
+    "publisherId": "EP4133"
+  },
+  {
     "titleId": "PPSA40383_00",
     "conceptId": 10021156,
     "name": "Train Merge Tycoon",
@@ -186604,6 +186668,30 @@
     "conceptId": 10021279,
     "name": "Pond Bloom",
     "contentId": "HP7989-PPSA40584_00-0050581350820065",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
+    "titleId": "PPSA40586_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "EP7960-PPSA40586_00-0213491390568342",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "PPSA40587_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "JP7943-PPSA40587_00-0528373078931454",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "PPSA40588_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "HP7989-PPSA40588_00-0547412716711137",
     "region": "HP",
     "publisherId": "HP7989"
   },
@@ -187112,6 +187200,14 @@
     "publisherId": "UB1027"
   },
   {
+    "titleId": "PPSA40927_00",
+    "conceptId": 10021089,
+    "name": "Cat in the Box",
+    "contentId": "HB2875-PPSA40927_00-0358301369470128",
+    "region": "HB",
+    "publisherId": "HB2875"
+  },
+  {
     "titleId": "PPSA40936_00",
     "conceptId": 10021441,
     "name": "Jeff Run",
@@ -187332,6 +187428,14 @@
     "conceptId": 10021828,
     "name": "Toy Machines: Playroom Rally",
     "contentId": "UP7552-PPSA41340_00-0507811262782544",
+    "region": "UP",
+    "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41384_00",
+    "conceptId": 10021869,
+    "name": "Pro Blackjack",
+    "contentId": "UP7552-PPSA41384_00-0341222623920786",
     "region": "UP",
     "publisherId": "UP7552"
   }

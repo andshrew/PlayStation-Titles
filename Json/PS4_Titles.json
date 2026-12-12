@@ -502018,6 +502018,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA56598_00",
+    "conceptId": 10016775,
+    "name": "CODE Bunny",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA56599_00",
     "conceptId": 10016797,
     "name": "Tenshokyo: Tokyo Drift",
@@ -533590,13 +533601,13 @@
   {
     "titleId": "CUSA60358_00",
     "conceptId": 10020509,
-    "name": "DUNGEON ARTIFACT",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "\u3010\u4f53\u9a13\u7248\u3011 \u30c0\u30f3\u30b8\u30e7\u30f3\u30a2\u30fc\u30c6\u30a3\u30d5\u30a1\u30af\u30c8",
+    "contentId": "JP0741-CUSA60358_00-DGNARTIFACTRZZZZ",
+    "region": "JP",
+    "publisherId": "JP0741",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60359_00",
@@ -533679,12 +533690,12 @@
     "titleId": "CUSA60374_00",
     "conceptId": 10021089,
     "name": "Cat in the Box",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2875-CUSA60374_00-0505546492942268",
+    "region": "HB",
+    "publisherId": "HB2875",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60375_00",
@@ -533965,6 +533976,17 @@
     "titleId": "CUSA60423_00",
     "conceptId": 10004894,
     "name": "ZERO FIRE  -TOAPLAN ARCADE GARAGE-",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60425_00",
+    "conceptId": 10021100,
+    "name": "NOT OUR KIDS",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534721,9 +534743,53 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60584_00",
+    "conceptId": 10021996,
+    "name": "Pro Roulette",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60585_00",
+    "conceptId": 10021998,
+    "name": "Helix Vanguard",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60588_00",
     "conceptId": 10022010,
     "name": "Potato Cleaner Simulator",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60591_00",
+    "conceptId": 10022023,
+    "name": "Flight Pilot Simulator 2027",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60592_00",
+    "conceptId": 10022025,
+    "name": "Brush Hour: Tidy up the Art Shop!",
     "contentId": null,
     "region": null,
     "publisherId": null,
