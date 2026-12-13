@@ -532961,6 +532961,50 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60247_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "UP7962-CUSA60247_00-0665893132171998",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60248_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "EP7960-CUSA60248_00-0062436849901839",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60249_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "JP7943-CUSA60249_00-0513882457521497",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60250_00",
+    "conceptId": 10021280,
+    "name": "Orbit Garden",
+    "contentId": "HP7989-CUSA60250_00-0176068711454990",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -533694,7 +533738,7 @@
     "region": "HB",
     "publisherId": "HB2875",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -533806,6 +533850,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60393_00",
+    "conceptId": 10021530,
+    "name": "Danchi Days",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60396_00",
@@ -534336,6 +534391,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60490_00",
+    "conceptId": 10021771,
+    "name": "Super Trix's Adventures: Heart of the Forest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60496_00",
     "conceptId": 10021782,
     "name": "Grass Rush",
@@ -534680,6 +534746,28 @@
     "titleId": "CUSA60559_00",
     "conceptId": 10021936,
     "name": "Nitro Drift Racer",
+    "contentId": "UP7552-CUSA60559_00-0355735315009036",
+    "region": "UP",
+    "publisherId": "UP7552",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60560_00",
+    "conceptId": 10021937,
+    "name": "Choppers Global War",
+    "contentId": "UP7552-CUSA60560_00-0441020004856894",
+    "region": "UP",
+    "publisherId": "UP7552",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60564_00",
+    "conceptId": 10021840,
+    "name": "Haunted! But Sorted.",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534688,9 +534776,9 @@
     "pS5BackCompat": null
   },
   {
-    "titleId": "CUSA60564_00",
-    "conceptId": 10021840,
-    "name": "Haunted! But Sorted.",
+    "titleId": "CUSA60568_00",
+    "conceptId": 10021956,
+    "name": "GALACTIC GLORY: COLOSSEUM",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534735,6 +534823,17 @@
     "titleId": "CUSA60579_00",
     "conceptId": 10021987,
     "name": "Dark Harvest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60583_00",
+    "conceptId": 10021991,
+    "name": "Beltbound",
     "contentId": null,
     "region": null,
     "publisherId": null,
