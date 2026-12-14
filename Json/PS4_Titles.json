@@ -533579,13 +533579,13 @@
   {
     "titleId": "CUSA60347_00",
     "conceptId": 10021422,
-    "name": "Slotline: Slot Car Incremental",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Slotline",
+    "contentId": "UB0786-CUSA60347_00-0375000954854398",
+    "region": "UB",
+    "publisherId": "UB0786",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60349_00",
@@ -534314,6 +534314,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60473_00",
+    "conceptId": 10020506,
+    "name": "Astral Dive",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60474_00",
     "conceptId": 10018014,
     "name": "Pyramid Platformer - The Gem Heist",
@@ -534526,6 +534537,17 @@
     "titleId": "CUSA60514_00",
     "conceptId": 10021836,
     "name": "Pottery Simulator: Kiln & Brush",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60515_00",
+    "conceptId": 10021837,
+    "name": "Haunted Pawgrave Gardens",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534845,12 +534867,12 @@
     "titleId": "CUSA60584_00",
     "conceptId": 10021996,
     "name": "Pro Roulette",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP7552-CUSA60584_00-0244070967633563",
+    "region": "UP",
+    "publisherId": "UP7552",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60585_00",
@@ -534889,6 +534911,17 @@
     "titleId": "CUSA60592_00",
     "conceptId": 10022025,
     "name": "Brush Hour: Tidy up the Art Shop!",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60595_00",
+    "conceptId": 10018819,
+    "name": "Suika Monsters",
     "contentId": null,
     "region": null,
     "publisherId": null,
