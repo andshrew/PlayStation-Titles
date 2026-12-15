@@ -366632,6 +366632,14 @@
     "publisherId": "UB0837"
   },
   {
+    "titleId": "CUSA56815_00",
+    "conceptId": 10016992,
+    "name": "PitterPot Cursed Thicket",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA56817_00",
     "conceptId": 10013771,
     "name": "Ariana and the Elder Codex",
@@ -384954,10 +384962,10 @@
   {
     "titleId": "CUSA59723_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "UP1023-CUSA59723_00-MAINGAMEDEMO0000",
+    "region": "UP",
+    "publisherId": "UP1023"
   },
   {
     "titleId": "CUSA59725_00",
@@ -387346,10 +387354,10 @@
   {
     "titleId": "CUSA60212_00",
     "conceptId": 231308,
-    "name": "INAZUMA ELEVEN: Victory Road",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "INAZUMA ELEVEN: Victory Road Demo",
+    "contentId": "JP0720-CUSA60212_00-INZMDEMO20000000",
+    "region": "JP",
+    "publisherId": "JP0720"
   },
   {
     "titleId": "CUSA60213_00",
@@ -387640,6 +387648,14 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "CUSA60251_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "UP7962-CUSA60251_00-0436277637854662",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -387715,9 +387731,9 @@
     "titleId": "CUSA60270_00",
     "conceptId": 10021300,
     "name": "Rock, Paper, Rumble",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HP4772-CUSA60270_00-0559882571794312",
+    "region": "HP",
+    "publisherId": "HP4772"
   },
   {
     "titleId": "CUSA60289_00",
@@ -387979,9 +387995,9 @@
     "titleId": "CUSA60330_00",
     "conceptId": 10019339,
     "name": "Treetop Trials",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB1941-CUSA60330_00-0399363840509887",
+    "region": "JB",
+    "publisherId": "JB1941"
   },
   {
     "titleId": "CUSA60332_00",
@@ -388328,6 +388344,14 @@
     "publisherId": "HB2226"
   },
   {
+    "titleId": "CUSA60405_00",
+    "conceptId": 10021557,
+    "name": "More Water!",
+    "contentId": "UP7578-CUSA60405_00-0443625384750971",
+    "region": "UP",
+    "publisherId": "UP7578"
+  },
+  {
     "titleId": "CUSA60406_00",
     "conceptId": 10009972,
     "name": "Kaptain Brawe: A Brawe New World",
@@ -388352,6 +388376,22 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60415_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60416_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60418_00",
     "conceptId": 10021550,
     "name": "Comunidad de Zombis",
@@ -388363,9 +388403,9 @@
     "titleId": "CUSA60419_00",
     "conceptId": 10021598,
     "name": "Mille-Feuille Stolen Harvest",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB1620-CUSA60419_00-0376849142222866",
+    "region": "HB",
+    "publisherId": "HB1620"
   },
   {
     "titleId": "CUSA60420_00",
@@ -388555,9 +388595,9 @@
     "titleId": "CUSA60461_00",
     "conceptId": 10021715,
     "name": "Shapes to Hell",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2250-CUSA60461_00-0598696579249657",
+    "region": "HB",
+    "publisherId": "HB2250"
   },
   {
     "titleId": "CUSA60465_00",
@@ -388579,6 +388619,14 @@
     "titleId": "CUSA60467_00",
     "conceptId": 10021730,
     "name": "Gemgrit",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60468_00",
+    "conceptId": 10021731,
+    "name": "Crop Cousins: Giant Harvest",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -388651,6 +388699,14 @@
     "titleId": "CUSA60487_00",
     "conceptId": 10021759,
     "name": "Loop Dash",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60488_00",
+    "conceptId": 10021762,
+    "name": "Queue Crew: A Co-op Theme Park Game",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -389035,6 +389091,14 @@
     "titleId": "CUSA60595_00",
     "conceptId": 10018819,
     "name": "Suika Monsters",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60597_00",
+    "conceptId": 10022043,
+    "name": "Unclaimed 03:13",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -471520,6 +471584,14 @@
     "publisherId": "UP8571"
   },
   {
+    "titleId": "PPSA18595_00",
+    "conceptId": 10009235,
+    "name": "Boxing Underdog",
+    "contentId": "EP8761-PPSA18595_00-0914893088868359",
+    "region": "EP",
+    "publisherId": "EP8761"
+  },
+  {
     "titleId": "PPSA18596_00",
     "conceptId": 228803,
     "name": "Night Trap",
@@ -553456,6 +553528,14 @@
     "publisherId": "JP1309"
   },
   {
+    "titleId": "PPSA34216_00",
+    "conceptId": 10017481,
+    "name": "Dome Keeper",
+    "contentId": "EP2187-PPSA34216_00-00000000000001DK",
+    "region": "EP",
+    "publisherId": "EP2187"
+  },
+  {
     "titleId": "PPSA34220_00",
     "conceptId": 10017392,
     "name": "Carambole Fireworks",
@@ -574544,6 +574624,14 @@
     "publisherId": "UP7939"
   },
   {
+    "titleId": "PPSA39857_00",
+    "conceptId": 10020787,
+    "name": "StarDust: Wish Of Witch",
+    "contentId": "UB1335-PPSA39857_00-0437194406646365",
+    "region": "UB",
+    "publisherId": "UB1335"
+  },
+  {
     "titleId": "PPSA39859_00",
     "conceptId": 10020789,
     "name": "Deadly Stakes",
@@ -575064,6 +575152,14 @@
     "publisherId": "UB0449"
   },
   {
+    "titleId": "PPSA40085_00",
+    "conceptId": 10020840,
+    "name": "Little YAYMEE! Village",
+    "contentId": "UB2835-PPSA40085_00-LILYAYMEEVILLAGE",
+    "region": "UB",
+    "publisherId": "UB2835"
+  },
+  {
     "titleId": "PPSA40097_00",
     "conceptId": 10020959,
     "name": "Calculus of Rot",
@@ -575294,6 +575390,14 @@
     "contentId": "UB0851-PPSA40220_00-THEABJSTANDPS500",
     "region": "UB",
     "publisherId": "UB0851"
+  },
+  {
+    "titleId": "PPSA40252_00",
+    "conceptId": 10020828,
+    "name": "Titanic Escape Simulator\u2122",
+    "contentId": "UB2203-PPSA40252_00-0866634592249357",
+    "region": "UB",
+    "publisherId": "UB2203"
   },
   {
     "titleId": "PPSA40256_00",
@@ -575592,6 +575696,14 @@
     "publisherId": "UB0851"
   },
   {
+    "titleId": "PPSA40460_00",
+    "conceptId": 10021204,
+    "name": "Moon Garden: First Light",
+    "contentId": "UP7592-PPSA40460_00-0451591726279939",
+    "region": "UP",
+    "publisherId": "UP7592"
+  },
+  {
     "titleId": "PPSA40469_00",
     "conceptId": 10021208,
     "name": "Needle in a Haystack",
@@ -575614,6 +575726,14 @@
     "contentId": "UB1453-PPSA40486_00-0462779916436530",
     "region": "UB",
     "publisherId": "UB1453"
+  },
+  {
+    "titleId": "PPSA40490_00",
+    "conceptId": 231308,
+    "name": "INAZUMA ELEVEN: Victory Road Demo",
+    "contentId": "JP0720-PPSA40490_00-INZMDEMO20000000",
+    "region": "JP",
+    "publisherId": "JP0720"
   },
   {
     "titleId": "PPSA40507_00",
@@ -575936,6 +576056,30 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "PPSA40589_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "UP7962-PPSA40589_00-0101701030345501",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "PPSA40590_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "EP7960-PPSA40590_00-0399747861852058",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "PPSA40591_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "JP7943-PPSA40591_00-0091886437070539",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
     "titleId": "PPSA40597_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -575998,6 +576142,14 @@
     "contentId": "UP7552-PPSA40613_00-0118088654712757",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA40620_00",
+    "conceptId": 10021300,
+    "name": "Rock, Paper, Rumble",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "PPSA40629_00",
@@ -576584,6 +576736,14 @@
     "publisherId": "HP7096"
   },
   {
+    "titleId": "PPSA41075_00",
+    "conceptId": 10021598,
+    "name": "Mille-Feuille Stolen Harvest",
+    "contentId": "HB1620-PPSA41075_00-0895363728253673",
+    "region": "HB",
+    "publisherId": "HB1620"
+  },
+  {
     "titleId": "PPSA41081_00",
     "conceptId": 10021601,
     "name": "As Long As She Forgot",
@@ -576648,6 +576808,14 @@
     "publisherId": "UB0111"
   },
   {
+    "titleId": "PPSA41207_00",
+    "conceptId": 10021715,
+    "name": "Shapes to Hell",
+    "contentId": "HB2250-PPSA41207_00-0823462418084014",
+    "region": "HB",
+    "publisherId": "HB2250"
+  },
+  {
     "titleId": "PPSA41218_00",
     "conceptId": 10021729,
     "name": "Hell Village: A Horror Story",
@@ -576688,12 +576856,36 @@
     "publisherId": "UB0683"
   },
   {
+    "titleId": "PPSA41289_00",
+    "conceptId": 10021781,
+    "name": "Christmas Toys Restoration",
+    "contentId": "EP6880-PPSA41289_00-0279532000354633",
+    "region": "EP",
+    "publisherId": "EP6880"
+  },
+  {
+    "titleId": "PPSA41329_00",
+    "conceptId": 10021822,
+    "name": "Shadow Gangs Zero",
+    "contentId": "UP8337-PPSA41329_00-0036266845656337",
+    "region": "UP",
+    "publisherId": "UP8337"
+  },
+  {
     "titleId": "PPSA41340_00",
     "conceptId": 10021828,
     "name": "Toy Machines: Playroom Rally",
     "contentId": "UP7552-PPSA41340_00-0507811262782544",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41381_00",
+    "conceptId": 10021867,
+    "name": "Captain Puff Survivors",
+    "contentId": "JB1432-PPSA41381_00-0573324104863066",
+    "region": "JB",
+    "publisherId": "JB1432"
   },
   {
     "titleId": "PPSA41384_00",

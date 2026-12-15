@@ -504119,6 +504119,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA56815_00",
+    "conceptId": 10016992,
+    "name": "PitterPot Cursed Thicket",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA56817_00",
     "conceptId": 10013771,
     "name": "Ariana and the Elder Codex",
@@ -515918,7 +515929,7 @@
     "region": "HB",
     "publisherId": "HB2024",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -529311,13 +529322,13 @@
   {
     "titleId": "CUSA59723_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "UP1023-CUSA59723_00-MAINGAMEDEMO0000",
+    "region": "UP",
+    "publisherId": "UP1023",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59725_00",
@@ -532600,13 +532611,13 @@
   {
     "titleId": "CUSA60212_00",
     "conceptId": 231308,
-    "name": "INAZUMA ELEVEN: Victory Road",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "INAZUMA ELEVEN: Victory Road Demo",
+    "contentId": "JP0720-CUSA60212_00-INZMDEMO20000000",
+    "region": "JP",
+    "publisherId": "JP0720",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60213_00",
@@ -533005,6 +533016,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60251_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "UP7962-CUSA60251_00-0436277637854662",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -533107,12 +533129,12 @@
     "titleId": "CUSA60270_00",
     "conceptId": 10021300,
     "name": "Rock, Paper, Rumble",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HP4772-CUSA60270_00-0559882571794312",
+    "region": "HP",
+    "publisherId": "HP4772",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60289_00",
@@ -533470,12 +533492,12 @@
     "titleId": "CUSA60330_00",
     "conceptId": 10019339,
     "name": "Treetop Trials",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JB1941-CUSA60330_00-0399363840509887",
+    "region": "JB",
+    "publisherId": "JB1941",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60332_00",
@@ -533951,6 +533973,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60405_00",
+    "conceptId": 10021557,
+    "name": "More Water!",
+    "contentId": "UP7578-CUSA60405_00-0443625384750971",
+    "region": "UP",
+    "publisherId": "UP7578",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60406_00",
     "conceptId": 10009972,
     "name": "Kaptain Brawe: A Brawe New World",
@@ -533984,6 +534017,28 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60415_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60416_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60418_00",
     "conceptId": 10021550,
     "name": "Comunidad de Zombis",
@@ -533998,12 +534053,12 @@
     "titleId": "CUSA60419_00",
     "conceptId": 10021598,
     "name": "Mille-Feuille Stolen Harvest",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB1620-CUSA60419_00-0376849142222866",
+    "region": "HB",
+    "publisherId": "HB1620",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60420_00",
@@ -534222,7 +534277,7 @@
     "region": "UB",
     "publisherId": "UB0111",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -534262,12 +534317,12 @@
     "titleId": "CUSA60461_00",
     "conceptId": 10021715,
     "name": "Shapes to Hell",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2250-CUSA60461_00-0598696579249657",
+    "region": "HB",
+    "publisherId": "HB2250",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60465_00",
@@ -534295,6 +534350,17 @@
     "titleId": "CUSA60467_00",
     "conceptId": 10021730,
     "name": "Gemgrit",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60468_00",
+    "conceptId": 10021731,
+    "name": "Crop Cousins: Giant Harvest",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534394,6 +534460,17 @@
     "titleId": "CUSA60487_00",
     "conceptId": 10021759,
     "name": "Loop Dash",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60488_00",
+    "conceptId": 10021762,
+    "name": "Queue Crew: A Co-op Theme Park Game",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -534922,6 +534999,17 @@
     "titleId": "CUSA60595_00",
     "conceptId": 10018819,
     "name": "Suika Monsters",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60597_00",
+    "conceptId": 10022043,
+    "name": "Unclaimed 03:13",
     "contentId": null,
     "region": null,
     "publisherId": null,
