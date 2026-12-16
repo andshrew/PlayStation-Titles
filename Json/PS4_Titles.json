@@ -429849,13 +429849,13 @@
   {
     "titleId": "CUSA49349_00",
     "conceptId": 10011351,
-    "name": "BOKURA",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "\u9055\u3046\u51ac\u306e\u307c\u304f\u3089",
+    "contentId": "HP7235-CUSA49349_00-0185164646356220",
+    "region": "HP",
+    "publisherId": "HP7235",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA49351_00",
@@ -492668,6 +492668,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA55647_00",
+    "conceptId": 10015971,
+    "name": "Ratchet & Clank",
+    "contentId": "UP9000-CUSA55647_00-SCUS971990000000",
+    "region": "UP",
+    "publisherId": "UP9000",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA55650_00",
     "conceptId": 221982,
     "name": "Rain World",
@@ -504120,6 +504131,17 @@
   },
   {
     "titleId": "CUSA56815_00",
+    "conceptId": 10016992,
+    "name": "PitterPot Cursed Thicket",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA56816_00",
     "conceptId": 10016992,
     "name": "PitterPot Cursed Thicket",
     "contentId": null,
@@ -530412,12 +530434,12 @@
     "titleId": "CUSA59888_00",
     "conceptId": 10020436,
     "name": "Merge Match March",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2005-CUSA59888_00-MERGEMATCHMARCH0",
+    "region": "UP",
+    "publisherId": "UP2005",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59891_00",
@@ -530660,6 +530682,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA59925_00",
+    "conceptId": 10020533,
+    "name": "Dexter Stardust : Adventures in Outer Space",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA59926_00",
@@ -532524,12 +532557,12 @@
     "titleId": "CUSA60200_00",
     "conceptId": 10018500,
     "name": "You're Nuts!",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP1270-CUSA60200_00-0777466311221706",
+    "region": "EP",
+    "publisherId": "EP1270",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60201_00",
@@ -533027,6 +533060,39 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60252_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "EP7960-CUSA60252_00-0849402353684750",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60253_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "JP7943-CUSA60253_00-0027742759080582",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60254_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "HP7989-CUSA60254_00-0067216741595525",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -533344,6 +533410,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60312_00",
+    "conceptId": 10021285,
+    "name": "The Last Cat in the Universe",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60313_00",
@@ -533877,12 +533954,12 @@
     "titleId": "CUSA60393_00",
     "conceptId": 10021530,
     "name": "Danchi Days",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2157-CUSA60393_00-0811283648652618",
+    "region": "UP",
+    "publisherId": "UP2157",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60396_00",

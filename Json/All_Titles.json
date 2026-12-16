@@ -312618,10 +312618,10 @@
   {
     "titleId": "CUSA49349_00",
     "conceptId": 10011351,
-    "name": "BOKURA",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "\u9055\u3046\u51ac\u306e\u307c\u304f\u3089",
+    "contentId": "HP7235-CUSA49349_00-0185164646356220",
+    "region": "HP",
+    "publisherId": "HP7235"
   },
   {
     "titleId": "CUSA49351_00",
@@ -358304,6 +358304,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA55647_00",
+    "conceptId": 10015971,
+    "name": "Ratchet & Clank",
+    "contentId": "UP9000-CUSA55647_00-SCUS971990000000",
+    "region": "UP",
+    "publisherId": "UP9000"
+  },
+  {
     "titleId": "CUSA55650_00",
     "conceptId": 221982,
     "name": "Rain World",
@@ -366633,6 +366641,14 @@
   },
   {
     "titleId": "CUSA56815_00",
+    "conceptId": 10016992,
+    "name": "PitterPot Cursed Thicket",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA56816_00",
     "conceptId": 10016992,
     "name": "PitterPot Cursed Thicket",
     "contentId": null,
@@ -385755,9 +385771,9 @@
     "titleId": "CUSA59888_00",
     "conceptId": 10020436,
     "name": "Merge Match March",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP2005-CUSA59888_00-MERGEMATCHMARCH0",
+    "region": "UP",
+    "publisherId": "UP2005"
   },
   {
     "titleId": "CUSA59891_00",
@@ -385934,6 +385950,14 @@
     "contentId": "EP0415-CUSA59924_00-0868176317164499",
     "region": "EP",
     "publisherId": "EP0415"
+  },
+  {
+    "titleId": "CUSA59925_00",
+    "conceptId": 10020533,
+    "name": "Dexter Stardust : Adventures in Outer Space",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA59926_00",
@@ -387291,9 +387315,9 @@
     "titleId": "CUSA60200_00",
     "conceptId": 10018500,
     "name": "You're Nuts!",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "EP1270-CUSA60200_00-0777466311221706",
+    "region": "EP",
+    "publisherId": "EP1270"
   },
   {
     "titleId": "CUSA60201_00",
@@ -387656,6 +387680,30 @@
     "publisherId": "UP7962"
   },
   {
+    "titleId": "CUSA60252_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "EP7960-CUSA60252_00-0849402353684750",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA60253_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "JP7943-CUSA60253_00-0027742759080582",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "CUSA60254_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "HP7989-CUSA60254_00-0067216741595525",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -387886,6 +387934,14 @@
     "contentId": "UP7552-CUSA60311_00-0981543068838284",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "CUSA60312_00",
+    "conceptId": 10021285,
+    "name": "The Last Cat in the Universe",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA60313_00",
@@ -388275,9 +388331,9 @@
     "titleId": "CUSA60393_00",
     "conceptId": 10021530,
     "name": "Danchi Days",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP2157-CUSA60393_00-0811283648652618",
+    "region": "UP",
+    "publisherId": "UP2157"
   },
   {
     "titleId": "CUSA60396_00",
@@ -539800,6 +539856,14 @@
     "publisherId": "EB0963"
   },
   {
+    "titleId": "PPSA31556_00",
+    "conceptId": 10015971,
+    "name": "Ratchet & Clank",
+    "contentId": "UP9000-PPSA31556_00-SCUS971990000000",
+    "region": "UP",
+    "publisherId": "UP9000"
+  },
+  {
     "titleId": "PPSA31559_00",
     "conceptId": 10015975,
     "name": "Surviving Mars Pioneer",
@@ -541894,6 +541958,14 @@
     "contentId": "HB1589-PPSA31924_00-CHICKENHAREATOSB",
     "region": "HB",
     "publisherId": "HB1589"
+  },
+  {
+    "titleId": "PPSA31925_00",
+    "conceptId": 10015249,
+    "name": "Hubert",
+    "contentId": "UB1712-PPSA31925_00-0575852919002799",
+    "region": "UB",
+    "publisherId": "UB1712"
   },
   {
     "titleId": "PPSA31927_00",
@@ -566288,6 +566360,14 @@
     "publisherId": "UP2011"
   },
   {
+    "titleId": "PPSA36893_00",
+    "conceptId": 10019063,
+    "name": "Chess Pills",
+    "contentId": "UB0449-PPSA36893_00-0944986194652858",
+    "region": "UB",
+    "publisherId": "UB0449"
+  },
+  {
     "titleId": "PPSA36899_00",
     "conceptId": 10019065,
     "name": "Curse of Resthaven",
@@ -571616,6 +571696,14 @@
     "publisherId": "UP0097"
   },
   {
+    "titleId": "PPSA38445_00",
+    "conceptId": 10019969,
+    "name": "FlatOut 4: Total Insanity VR",
+    "contentId": "EB1267-PPSA38445_00-00000000000FO4VR",
+    "region": "EB",
+    "publisherId": "EB1267"
+  },
+  {
     "titleId": "PPSA38448_00",
     "conceptId": 10019972,
     "name": "Dumb Ways To Build",
@@ -573488,6 +573576,14 @@
     "publisherId": null
   },
   {
+    "titleId": "PPSA39221_00",
+    "conceptId": 10020436,
+    "name": "Merge Match March",
+    "contentId": "UP2005-PPSA39221_00-MERGEMATCHMARCH0",
+    "region": "UP",
+    "publisherId": "UP2005"
+  },
+  {
     "titleId": "PPSA39223_00",
     "conceptId": 10017620,
     "name": "Phantom Blade Zero",
@@ -573838,6 +573934,14 @@
     "contentId": "JB2682-PPSA39406_00-0462689924261615",
     "region": "JB",
     "publisherId": "JB2682"
+  },
+  {
+    "titleId": "PPSA39407_00",
+    "conceptId": 10020552,
+    "name": "Sanitarium Enhanced",
+    "contentId": "EP6260-PPSA39407_00-0297941158076023",
+    "region": "EP",
+    "publisherId": "EP6260"
   },
   {
     "titleId": "PPSA39415_00",
@@ -575392,6 +575496,22 @@
     "publisherId": "UB0851"
   },
   {
+    "titleId": "PPSA40227_00",
+    "conceptId": 10011432,
+    "name": "Zero Ops Beta",
+    "contentId": "UP8127-PPSA40227_00-0032803005131469",
+    "region": "UP",
+    "publisherId": "UP8127"
+  },
+  {
+    "titleId": "PPSA40244_00",
+    "conceptId": 10020979,
+    "name": "Once,in Times of Chaos Demo",
+    "contentId": "HP8406-PPSA40244_00-0084195147432978",
+    "region": "HP",
+    "publisherId": "HP8406"
+  },
+  {
     "titleId": "PPSA40252_00",
     "conceptId": 10020828,
     "name": "Titanic Escape Simulator\u2122",
@@ -576080,6 +576200,14 @@
     "publisherId": "JP7943"
   },
   {
+    "titleId": "PPSA40592_00",
+    "conceptId": 10021281,
+    "name": "Two-String Kite",
+    "contentId": "HP7989-PPSA40592_00-0966294122864228",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "PPSA40597_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -576144,12 +576272,20 @@
     "publisherId": "UP7552"
   },
   {
+    "titleId": "PPSA40616_00",
+    "conceptId": 10021034,
+    "name": "Haul Yeah!",
+    "contentId": "UB1288-PPSA40616_00-0397393921268381",
+    "region": "UB",
+    "publisherId": "UB1288"
+  },
+  {
     "titleId": "PPSA40620_00",
     "conceptId": 10021300,
     "name": "Rock, Paper, Rumble",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HP4772-PPSA40620_00-0811878576883840",
+    "region": "HP",
+    "publisherId": "HP4772"
   },
   {
     "titleId": "PPSA40629_00",
@@ -576736,6 +576872,14 @@
     "publisherId": "HP7096"
   },
   {
+    "titleId": "PPSA41052_00",
+    "conceptId": 10021579,
+    "name": "Grid & Loot",
+    "contentId": "UP8255-PPSA41052_00-GRID0AND0LOOT000",
+    "region": "UP",
+    "publisherId": "UP8255"
+  },
+  {
     "titleId": "PPSA41075_00",
     "conceptId": 10021598,
     "name": "Mille-Feuille Stolen Harvest",
@@ -576862,6 +577006,22 @@
     "contentId": "EP6880-PPSA41289_00-0279532000354633",
     "region": "EP",
     "publisherId": "EP6880"
+  },
+  {
+    "titleId": "PPSA41320_00",
+    "conceptId": 234377,
+    "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+    "contentId": "EP1053-PPSA41320_00-0630494680424600",
+    "region": "EP",
+    "publisherId": "EP1053"
+  },
+  {
+    "titleId": "PPSA41324_00",
+    "conceptId": 234377,
+    "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+    "contentId": "UP1057-PPSA41324_00-0637703464282171",
+    "region": "UP",
+    "publisherId": "UP1057"
   },
   {
     "titleId": "PPSA41329_00",
