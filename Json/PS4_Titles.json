@@ -514714,13 +514714,13 @@
   {
     "titleId": "CUSA57899_00",
     "conceptId": 10017963,
-    "name": "Mega Man: Dual Override",
+    "name": "Mega Man: Dual Override PS4 & PS5",
     "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "region": "UP",
+    "publisherId": "UP0102",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA57900_00",
@@ -528332,10 +528332,10 @@
   {
     "titleId": "CUSA59540_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "JP3372-CUSA59540_00-MAINGAMEDEMO0000",
+    "region": "JP",
+    "publisherId": "JP3372",
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
@@ -529763,12 +529763,12 @@
     "titleId": "CUSA59767_00",
     "conceptId": 10004510,
     "name": "WITCH ON THE HOLY NIGHT",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HP0036-CUSA59767_00-GAME000000MAHOYO",
+    "region": "HP",
+    "publisherId": "HP0036",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59768_00",
@@ -530691,7 +530691,7 @@
     "region": "EP",
     "publisherId": "EP0896",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -532073,12 +532073,12 @@
     "titleId": "CUSA60121_00",
     "conceptId": 10020993,
     "name": "Legend of Hand",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP0896-CUSA60121_00-LEGENDOFHANDRATG",
+    "region": "EP",
+    "publisherId": "EP0896",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60126_00",
@@ -532530,6 +532530,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60191_00",
+    "conceptId": 10021190,
+    "name": "Blades For Hire",
+    "contentId": "EB0685-CUSA60191_00-BFHPS4SIEE000000",
+    "region": "EB",
+    "publisherId": "EB0685",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60192_00",
@@ -533613,12 +533624,12 @@
     "titleId": "CUSA60329_00",
     "conceptId": 10021382,
     "name": "Rage Swarm",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2833-CUSA60329_00-2000000000000000",
+    "region": "UP",
+    "publisherId": "UP2833",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60330_00",
@@ -534185,12 +534196,12 @@
     "titleId": "CUSA60418_00",
     "conceptId": 10021550,
     "name": "Comunidad de Zombis",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB1503-CUSA60418_00-0883476267626294",
+    "region": "UB",
+    "publisherId": "UB1503",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60419_00",
@@ -534625,12 +534636,12 @@
     "titleId": "CUSA60490_00",
     "conceptId": 10021771,
     "name": "Super Trix's Adventures: Heart of the Forest",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB0111-CUSA60490_00-0694254382125106",
+    "region": "UB",
+    "publisherId": "UB0111",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60496_00",
@@ -534801,12 +534812,12 @@
     "titleId": "CUSA60522_00",
     "conceptId": 10021856,
     "name": "Brawlmancer",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2875-CUSA60522_00-0406272416279936",
+    "region": "HB",
+    "publisherId": "HB2875",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60523_00",
@@ -534977,6 +534988,17 @@
     "titleId": "CUSA60557_00",
     "conceptId": 10021919,
     "name": "Block & Blot: The Magical Misprint",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60558_00",
+    "conceptId": 10021917,
+    "name": "Good Home Only: A Pet Adoption Inspection Game",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -535175,6 +535197,17 @@
     "titleId": "CUSA60600_00",
     "conceptId": 10022069,
     "name": "3 Card Poker",
+    "contentId": "UP7552-CUSA60600_00-0629990283543101",
+    "region": "UP",
+    "publisherId": "UP7552",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60608_00",
+    "conceptId": 10022093,
+    "name": "Inkshard Siege",
     "contentId": null,
     "region": null,
     "publisherId": null,
@@ -535186,6 +535219,17 @@
     "titleId": "CUSA60610_00",
     "conceptId": 10015249,
     "name": "Hubert",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60612_00",
+    "conceptId": 10022113,
+    "name": "Zod",
     "contentId": null,
     "region": null,
     "publisherId": null,
