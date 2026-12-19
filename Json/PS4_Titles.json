@@ -359370,6 +359370,28 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA41704_00",
+    "conceptId": 10007619,
+    "name": "Toxic Crusaders",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA41707_00",
+    "conceptId": 10007619,
+    "name": "Toxic Crusaders",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA41708_00",
     "conceptId": 10007619,
     "name": "Toxic Crusaders",
@@ -528338,7 +528360,7 @@
     "publisherId": "JP3372",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59542_00",
@@ -529476,13 +529498,13 @@
   {
     "titleId": "CUSA59736_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "EP4492-CUSA59736_00-MAINGAMEDEMO0000",
+    "region": "EP",
+    "publisherId": "EP4492",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59737_00",
@@ -530114,13 +530136,13 @@
   {
     "titleId": "CUSA59818_00",
     "conceptId": 10020294,
-    "name": "Lucky Luke: The Lonesome Cowboy Collection",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Lucky Luke: Lonesome Cowboy Collection",
+    "contentId": "UP0182-CUSA59818_00-0156467454991883",
+    "region": "UP",
+    "publisherId": "UP0182",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59825_00",
@@ -530543,13 +530565,13 @@
   {
     "titleId": "CUSA59897_00",
     "conceptId": 10004510,
-    "name": "WITCH ON THE HOLY NIGHT",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "Magician's Basic Tune",
+    "contentId": "HP0036-CUSA59897_00-WITCH00BASICTUNE",
+    "region": "HP",
+    "publisherId": "HP0036",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59898_00",
@@ -533159,6 +533181,50 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60255_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "UP7962-CUSA60255_00-0382612683164618",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60256_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "EP7960-CUSA60256_00-0693906294553898",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60257_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "JP7943-CUSA60257_00-0634235030235555",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60258_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "HP7989-CUSA60258_00-0841706744063468",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -534017,6 +534083,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60391_00",
+    "conceptId": 10021525,
+    "name": "Legend of Gladiator",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60393_00",
     "conceptId": 10021530,
     "name": "Danchi Days",
@@ -534640,7 +534717,7 @@
     "region": "UB",
     "publisherId": "UB0111",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
   },
   {
@@ -535029,6 +535106,28 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60562_00",
+    "conceptId": 10021947,
+    "name": "Stones Keeper: Director's Cut",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60563_00",
+    "conceptId": 10021948,
+    "name": "Stones Keeper II: Chaos Lord",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60564_00",
     "conceptId": 10021840,
     "name": "Haunted! But Sorted.",
@@ -535202,7 +535301,7 @@
     "publisherId": "UP7552",
     "psVR": null,
     "pS4Pro": "Supported",
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60608_00",
@@ -535230,6 +535329,17 @@
     "titleId": "CUSA60612_00",
     "conceptId": 10022113,
     "name": "Zod",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60623_00",
+    "conceptId": 10022123,
+    "name": "Doki Monsters: Quest",
     "contentId": null,
     "region": null,
     "publisherId": null,

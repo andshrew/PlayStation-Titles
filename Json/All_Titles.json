@@ -261360,6 +261360,22 @@
     "publisherId": "UP4293"
   },
   {
+    "titleId": "CUSA41704_00",
+    "conceptId": 10007619,
+    "name": "Toxic Crusaders",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA41707_00",
+    "conceptId": 10007619,
+    "name": "Toxic Crusaders",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA41708_00",
     "conceptId": 10007619,
     "name": "Toxic Crusaders",
@@ -385074,10 +385090,10 @@
   {
     "titleId": "CUSA59736_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "EP4492-CUSA59736_00-MAINGAMEDEMO0000",
+    "region": "EP",
+    "publisherId": "EP4492"
   },
   {
     "titleId": "CUSA59737_00",
@@ -385538,10 +385554,10 @@
   {
     "titleId": "CUSA59818_00",
     "conceptId": 10020294,
-    "name": "Lucky Luke: The Lonesome Cowboy Collection",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Lucky Luke: Lonesome Cowboy Collection",
+    "contentId": "UP0182-CUSA59818_00-0156467454991883",
+    "region": "UP",
+    "publisherId": "UP0182"
   },
   {
     "titleId": "CUSA59825_00",
@@ -385850,10 +385866,10 @@
   {
     "titleId": "CUSA59897_00",
     "conceptId": 10004510,
-    "name": "WITCH ON THE HOLY NIGHT",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Magician's Basic Tune",
+    "contentId": "HP0036-CUSA59897_00-WITCH00BASICTUNE",
+    "region": "HP",
+    "publisherId": "HP0036"
   },
   {
     "titleId": "CUSA59898_00",
@@ -387752,6 +387768,38 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "CUSA60255_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "UP7962-CUSA60255_00-0382612683164618",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "CUSA60256_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "EP7960-CUSA60256_00-0693906294553898",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA60257_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "JP7943-CUSA60257_00-0634235030235555",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "CUSA60258_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "HP7989-CUSA60258_00-0841706744063468",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "CUSA60259_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -388374,6 +388422,14 @@
     "contentId": "HP4772-CUSA60390_00-0945204932057686",
     "region": "HP",
     "publisherId": "HP4772"
+  },
+  {
+    "titleId": "CUSA60391_00",
+    "conceptId": 10021525,
+    "name": "Legend of Gladiator",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA60393_00",
@@ -389112,6 +389168,22 @@
     "publisherId": "UP7552"
   },
   {
+    "titleId": "CUSA60562_00",
+    "conceptId": 10021947,
+    "name": "Stones Keeper: Director's Cut",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60563_00",
+    "conceptId": 10021948,
+    "name": "Stones Keeper II: Chaos Lord",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60564_00",
     "conceptId": 10021840,
     "name": "Haunted! But Sorted.",
@@ -389259,6 +389331,14 @@
     "titleId": "CUSA60612_00",
     "conceptId": 10022113,
     "name": "Zod",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60623_00",
+    "conceptId": 10022123,
+    "name": "Doki Monsters: Quest",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -498128,6 +498208,14 @@
     "publisherId": "HP6309"
   },
   {
+    "titleId": "PPSA23947_00",
+    "conceptId": 10011467,
+    "name": "Offroad Masters: Motocross Races",
+    "contentId": "UP7578-PPSA23947_00-0286382136627561",
+    "region": "UP",
+    "publisherId": "UP7578"
+  },
+  {
     "titleId": "PPSA23948_00",
     "conceptId": 10011467,
     "name": "Offroad Masters: Motocross Races",
@@ -558120,6 +558208,14 @@
     "publisherId": "HB1179"
   },
   {
+    "titleId": "PPSA34984_00",
+    "conceptId": 10015851,
+    "name": "IronSagaVS",
+    "contentId": "EB2054-PPSA34984_00-0017866497467923",
+    "region": "EB",
+    "publisherId": "EB2054"
+  },
+  {
     "titleId": "PPSA34985_00",
     "conceptId": 10017945,
     "name": "R-Type Dimensions III",
@@ -560942,6 +561038,14 @@
     "contentId": "UB0190-PPSA35622_00-0558778602790212",
     "region": "UB",
     "publisherId": "UB0190"
+  },
+  {
+    "titleId": "PPSA35623_00",
+    "conceptId": 10018335,
+    "name": "Dimensionals",
+    "contentId": "EP3540-PPSA35623_00-DIMENSIONALS0PS5",
+    "region": "EP",
+    "publisherId": "EP3540"
   },
   {
     "titleId": "PPSA35624_00",
@@ -567627,9 +567731,9 @@
     "titleId": "PPSA37151_00",
     "conceptId": 10018849,
     "name": "REDSTREAM DISPATCH",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HP7096-PPSA37151_00-0659827848717187",
+    "region": "HP",
+    "publisherId": "HP7096"
   },
   {
     "titleId": "PPSA37152_00",
@@ -572552,6 +572656,14 @@
     "publisherId": "UP1023"
   },
   {
+    "titleId": "PPSA38732_00",
+    "conceptId": 10019493,
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "UP1023-PPSA38732_00-MAINGAMEDEMO0000",
+    "region": "UP",
+    "publisherId": "UP1023"
+  },
+  {
     "titleId": "PPSA38737_00",
     "conceptId": 10019084,
     "name": "CRYMELIGHT Demo",
@@ -574688,6 +574800,14 @@
     "publisherId": "UB2202"
   },
   {
+    "titleId": "PPSA39645_00",
+    "conceptId": 10019160,
+    "name": "PBA Pro Bowling 2027",
+    "contentId": "EP2058-PPSA39645_00-PBAPROBOWLING027",
+    "region": "EP",
+    "publisherId": "EP2058"
+  },
+  {
     "titleId": "PPSA39646_00",
     "conceptId": 10018781,
     "name": "Floor 9",
@@ -574862,6 +574982,14 @@
     "contentId": "HB2115-PPSA39767_00-0559842992437301",
     "region": "HB",
     "publisherId": "HB2115"
+  },
+  {
+    "titleId": "PPSA39770_00",
+    "conceptId": 10020737,
+    "name": "Village Merchant",
+    "contentId": "EP1549-PPSA39770_00-0187407504958535",
+    "region": "EP",
+    "publisherId": "EP1549"
   },
   {
     "titleId": "PPSA39773_00",
@@ -575296,6 +575424,14 @@
     "publisherId": "JB2357"
   },
   {
+    "titleId": "PPSA39964_00",
+    "conceptId": 10017754,
+    "name": "MR.ELEVATOR Soundtrack",
+    "contentId": "UB2158-PPSA39964_00-0321804459490571",
+    "region": "UB",
+    "publisherId": "UB2158"
+  },
+  {
     "titleId": "PPSA39974_00",
     "conceptId": 10020869,
     "name": "An Eggcelent Sorting Game",
@@ -575680,6 +575816,14 @@
     "publisherId": "UB2815"
   },
   {
+    "titleId": "PPSA40146_00",
+    "conceptId": 10020997,
+    "name": "Iron Void : Silent Space",
+    "contentId": "UB2815-PPSA40146_00-USIRONVOID000000",
+    "region": "UB",
+    "publisherId": "UB2815"
+  },
+  {
     "titleId": "PPSA40160_00",
     "conceptId": 10020705,
     "name": "13Z: The Zodiac Trials",
@@ -575792,6 +575936,14 @@
     "publisherId": "EP6880"
   },
   {
+    "titleId": "PPSA40198_00",
+    "conceptId": 10021025,
+    "name": "Outbreak Vengeance",
+    "contentId": "UP6088-PPSA40198_00-0216134614794836",
+    "region": "UP",
+    "publisherId": "UP6088"
+  },
+  {
     "titleId": "PPSA40203_00",
     "conceptId": 10019830,
     "name": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
@@ -575892,6 +576044,14 @@
     "conceptId": 10021080,
     "name": "The Preservation District",
     "contentId": "JB2357-PPSA40268_00-TPDEUASJP0000000",
+    "region": "JB",
+    "publisherId": "JB2357"
+  },
+  {
+    "titleId": "PPSA40269_00",
+    "conceptId": 10021080,
+    "name": "The Preservation District",
+    "contentId": "JB2357-PPSA40269_00-TPDNA00000000000",
     "region": "JB",
     "publisherId": "JB2357"
   },
@@ -576046,6 +576206,14 @@
     "contentId": "EP3111-PPSA40358_00-JANDUSOFT0000001",
     "region": "EP",
     "publisherId": "EP3111"
+  },
+  {
+    "titleId": "PPSA40373_00",
+    "conceptId": 10021149,
+    "name": "Race Condition",
+    "contentId": "HB2226-PPSA40373_00-0424626781841352",
+    "region": "HB",
+    "publisherId": "HB2226"
   },
   {
     "titleId": "PPSA40375_00",
@@ -576608,6 +576776,30 @@
     "publisherId": "UP7962"
   },
   {
+    "titleId": "PPSA40594_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "EP7960-PPSA40594_00-0887766317502259",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "PPSA40595_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "JP7943-PPSA40595_00-0578023835739978",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
+    "titleId": "PPSA40596_00",
+    "conceptId": 10021282,
+    "name": "Paper Plane Post",
+    "contentId": "HP7989-PPSA40596_00-0358376681706663",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "PPSA40597_00",
     "conceptId": 10021283,
     "name": "Glowjar",
@@ -576888,6 +577080,14 @@
     "publisherId": "EP6019"
   },
   {
+    "titleId": "PPSA40714_00",
+    "conceptId": 10014061,
+    "name": "Panzer Dragoon Zwei: Remake Demo",
+    "contentId": "EP3948-PPSA40714_00-0256634671997864",
+    "region": "EP",
+    "publisherId": "EP3948"
+  },
+  {
     "titleId": "PPSA40716_00",
     "conceptId": 10021369,
     "name": "NEVER A PENALTY",
@@ -576918,6 +577118,14 @@
     "contentId": "HB2250-PPSA40727_00-0158944553490365",
     "region": "HB",
     "publisherId": "HB2250"
+  },
+  {
+    "titleId": "PPSA40728_00",
+    "conceptId": 10011942,
+    "name": "ACE COMBAT 8 Demo",
+    "contentId": "JP0700-PPSA40728_00-MAINGAMEDEMO0000",
+    "region": "JP",
+    "publisherId": "JP0700"
   },
   {
     "titleId": "PPSA40733_00",
@@ -577232,6 +577440,30 @@
     "publisherId": "UP8623"
   },
   {
+    "titleId": "PPSA40946_00",
+    "conceptId": 10003729,
+    "name": "Don't Be Afraid",
+    "contentId": "UP4724-PPSA40946_00-PS5DBA00000000US",
+    "region": "UP",
+    "publisherId": "UP4724"
+  },
+  {
+    "titleId": "PPSA40947_00",
+    "conceptId": 10003729,
+    "name": "Don't Be Afraid",
+    "contentId": "EP4897-PPSA40947_00-PS5DBA00000000EU",
+    "region": "EP",
+    "publisherId": "EP4897"
+  },
+  {
+    "titleId": "PPSA40948_00",
+    "conceptId": 10003729,
+    "name": "Don't Be Afraid",
+    "contentId": "JP4564-PPSA40948_00-PS5DBA00000000JP",
+    "region": "JP",
+    "publisherId": "JP4564"
+  },
+  {
     "titleId": "PPSA40953_00",
     "conceptId": 10021423,
     "name": "One Hop Further",
@@ -577270,6 +577502,14 @@
     "contentId": "HB1620-PPSA40969_00-0439741705052178",
     "region": "HB",
     "publisherId": "HB1620"
+  },
+  {
+    "titleId": "PPSA40997_00",
+    "conceptId": 10021538,
+    "name": "Minigolf Brake!",
+    "contentId": "UP7578-PPSA40997_00-0098428067427528",
+    "region": "UP",
+    "publisherId": "UP7578"
   },
   {
     "titleId": "PPSA41002_00",
@@ -577520,6 +577760,14 @@
     "publisherId": "EP6880"
   },
   {
+    "titleId": "PPSA41302_00",
+    "conceptId": 10021795,
+    "name": "Too Many Gulls",
+    "contentId": "UB1503-PPSA41302_00-0484414908489941",
+    "region": "UB",
+    "publisherId": "UB1503"
+  },
+  {
     "titleId": "PPSA41320_00",
     "conceptId": 234377,
     "name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
@@ -577584,11 +577832,35 @@
     "publisherId": "JB1432"
   },
   {
+    "titleId": "PPSA41428_00",
+    "conceptId": 10021908,
+    "name": "City of Hunger",
+    "contentId": "JB1432-PPSA41428_00-0497239761487727",
+    "region": "JB",
+    "publisherId": "JB1432"
+  },
+  {
     "titleId": "PPSA41457_00",
     "conceptId": 10021929,
     "name": "Christmas Cleanup",
     "contentId": "UB0683-PPSA41457_00-CHRISTMASCLEANUP",
     "region": "UB",
     "publisherId": "UB0683"
+  },
+  {
+    "titleId": "PPSA41466_00",
+    "conceptId": 10021936,
+    "name": "Nitro Drift Racer",
+    "contentId": "UP7552-PPSA41466_00-0156109348400858",
+    "region": "UP",
+    "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41491_00",
+    "conceptId": 10021960,
+    "name": "Whispers of Brokenwood",
+    "contentId": "EP3877-PPSA41491_00-WHISPERSBWBASEGA",
+    "region": "EP",
+    "publisherId": "EP3877"
   }
 ]
