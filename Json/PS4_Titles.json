@@ -421267,6 +421267,28 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA48466_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA48467_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA48468_00",
     "conceptId": 10010796,
     "name": "Sorry We're Closed",
@@ -534328,12 +534350,12 @@
     "titleId": "CUSA60425_00",
     "conceptId": 10021100,
     "name": "NOT OUR KIDS",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB1503-CUSA60425_00-0092122454035876",
+    "region": "UB",
+    "publisherId": "UB1503",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60428_00",
@@ -535032,12 +535054,12 @@
     "titleId": "CUSA60551_00",
     "conceptId": 10019893,
     "name": "Seven Chambers: Zodiac Mystery",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UB0548-CUSA60551_00-0744301718881967",
+    "region": "UB",
+    "publisherId": "UB0548",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60553_00",
@@ -535340,6 +535362,28 @@
     "titleId": "CUSA60623_00",
     "conceptId": 10022123,
     "name": "Doki Monsters: Quest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60625_00",
+    "conceptId": 10022119,
+    "name": "BACKROOMS: ESCAPE OR DIE",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60626_00",
+    "conceptId": 10022131,
+    "name": "Formula Racing 2027",
     "contentId": null,
     "region": null,
     "publisherId": null,

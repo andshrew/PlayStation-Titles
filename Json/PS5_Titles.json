@@ -185504,6 +185504,14 @@
     "publisherId": "HB2115"
   },
   {
+    "titleId": "PPSA39768_00",
+    "conceptId": 10020737,
+    "name": "Village Merchant",
+    "contentId": "UP1564-PPSA39768_00-0933873336337055",
+    "region": "UP",
+    "publisherId": "UP1564"
+  },
+  {
     "titleId": "PPSA39770_00",
     "conceptId": 10020737,
     "name": "Village Merchant",
@@ -186630,6 +186638,14 @@
     "contentId": "HB2226-PPSA40294_00-0615484297732244",
     "region": "HB",
     "publisherId": "HB2226"
+  },
+  {
+    "titleId": "PPSA40296_00",
+    "conceptId": 10021100,
+    "name": "NOT OUR KIDS",
+    "contentId": "UB1503-PPSA40296_00-0006405926897434",
+    "region": "UB",
+    "publisherId": "UB1503"
   },
   {
     "titleId": "PPSA40300_00",
@@ -188280,6 +188296,14 @@
     "publisherId": "EP6880"
   },
   {
+    "titleId": "PPSA41296_00",
+    "conceptId": 10021765,
+    "name": "Gas & Cars",
+    "contentId": "EP4000-PPSA41296_00-0671715230132027",
+    "region": "EP",
+    "publisherId": "EP4000"
+  },
+  {
     "titleId": "PPSA41302_00",
     "conceptId": 10021795,
     "name": "Too Many Gulls",
@@ -188318,6 +188342,14 @@
     "contentId": "UP7552-PPSA41340_00-0507811262782544",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41350_00",
+    "conceptId": 10021840,
+    "name": "Haunted! But Sorted.",
+    "contentId": "UB1551-PPSA41350_00-HAUNTEDBUTSORTED",
+    "region": "UB",
+    "publisherId": "UB1551"
   },
   {
     "titleId": "PPSA41368_00",
@@ -188382,5 +188414,13 @@
     "contentId": "EP3877-PPSA41491_00-WHISPERSBWBASEGA",
     "region": "EP",
     "publisherId": "EP3877"
+  },
+  {
+    "titleId": "PPSA41540_00",
+    "conceptId": 10021996,
+    "name": "Pro Roulette",
+    "contentId": "UP7552-PPSA41540_00-0407627111182939",
+    "region": "UP",
+    "publisherId": "UP7552"
   }
 ]

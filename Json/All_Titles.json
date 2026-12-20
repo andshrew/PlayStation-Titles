@@ -306376,6 +306376,22 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA48466_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA48467_00",
+    "conceptId": 10010792,
+    "name": "Heisting",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA48468_00",
     "conceptId": 10010796,
     "name": "Sorry We're Closed",
@@ -388603,9 +388619,9 @@
     "titleId": "CUSA60425_00",
     "conceptId": 10021100,
     "name": "NOT OUR KIDS",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB1503-CUSA60425_00-0092122454035876",
+    "region": "UB",
+    "publisherId": "UB1503"
   },
   {
     "titleId": "CUSA60428_00",
@@ -389115,9 +389131,9 @@
     "titleId": "CUSA60551_00",
     "conceptId": 10019893,
     "name": "Seven Chambers: Zodiac Mystery",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB0548-CUSA60551_00-0744301718881967",
+    "region": "UB",
+    "publisherId": "UB0548"
   },
   {
     "titleId": "CUSA60553_00",
@@ -389339,6 +389355,22 @@
     "titleId": "CUSA60623_00",
     "conceptId": 10022123,
     "name": "Doki Monsters: Quest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60625_00",
+    "conceptId": 10022119,
+    "name": "BACKROOMS: ESCAPE OR DIE",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60626_00",
+    "conceptId": 10022131,
+    "name": "Formula Racing 2027",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -574984,6 +575016,14 @@
     "publisherId": "HB2115"
   },
   {
+    "titleId": "PPSA39768_00",
+    "conceptId": 10020737,
+    "name": "Village Merchant",
+    "contentId": "UP1564-PPSA39768_00-0933873336337055",
+    "region": "UP",
+    "publisherId": "UP1564"
+  },
+  {
     "titleId": "PPSA39770_00",
     "conceptId": 10020737,
     "name": "Village Merchant",
@@ -576110,6 +576150,14 @@
     "contentId": "HB2226-PPSA40294_00-0615484297732244",
     "region": "HB",
     "publisherId": "HB2226"
+  },
+  {
+    "titleId": "PPSA40296_00",
+    "conceptId": 10021100,
+    "name": "NOT OUR KIDS",
+    "contentId": "UB1503-PPSA40296_00-0006405926897434",
+    "region": "UB",
+    "publisherId": "UB1503"
   },
   {
     "titleId": "PPSA40300_00",
@@ -577760,6 +577808,14 @@
     "publisherId": "EP6880"
   },
   {
+    "titleId": "PPSA41296_00",
+    "conceptId": 10021765,
+    "name": "Gas & Cars",
+    "contentId": "EP4000-PPSA41296_00-0671715230132027",
+    "region": "EP",
+    "publisherId": "EP4000"
+  },
+  {
     "titleId": "PPSA41302_00",
     "conceptId": 10021795,
     "name": "Too Many Gulls",
@@ -577798,6 +577854,14 @@
     "contentId": "UP7552-PPSA41340_00-0507811262782544",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41350_00",
+    "conceptId": 10021840,
+    "name": "Haunted! But Sorted.",
+    "contentId": "UB1551-PPSA41350_00-HAUNTEDBUTSORTED",
+    "region": "UB",
+    "publisherId": "UB1551"
   },
   {
     "titleId": "PPSA41368_00",
@@ -577862,5 +577926,13 @@
     "contentId": "EP3877-PPSA41491_00-WHISPERSBWBASEGA",
     "region": "EP",
     "publisherId": "EP3877"
+  },
+  {
+    "titleId": "PPSA41540_00",
+    "conceptId": 10021996,
+    "name": "Pro Roulette",
+    "contentId": "UP7552-PPSA41540_00-0407627111182939",
+    "region": "UP",
+    "publisherId": "UP7552"
   }
 ]
