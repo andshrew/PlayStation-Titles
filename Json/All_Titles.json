@@ -118971,9 +118971,9 @@
     "titleId": "CUSA16800_00",
     "conceptId": 234701,
     "name": "Barton Lynch Pro Surfing",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "EP1379-CUSA16800_00-BARTONLYNCHS2021",
+    "region": "EP",
+    "publisherId": "EP1379"
   },
   {
     "titleId": "CUSA16803_00",
@@ -387874,10 +387874,10 @@
   {
     "titleId": "CUSA60268_00",
     "conceptId": 10021286,
-    "name": "Croc's World Construction Kit 3",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Crocs World Construction Kit 3",
+    "contentId": "UP4786-CUSA60268_00-CWCK300000000001",
+    "region": "UP",
+    "publisherId": "UP4786"
   },
   {
     "titleId": "CUSA60269_00",
@@ -388507,9 +388507,9 @@
     "titleId": "CUSA60403_00",
     "conceptId": 10018501,
     "name": "Verho - Curse of Faces",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "EB2447-CUSA60403_00-0211212939342060",
+    "region": "EB",
+    "publisherId": "EB2447"
   },
   {
     "titleId": "CUSA60404_00",
@@ -388904,6 +388904,14 @@
     "publisherId": "UB0111"
   },
   {
+    "titleId": "CUSA60493_00",
+    "conceptId": 10021772,
+    "name": "Minimal Chroma Enigma",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60496_00",
     "conceptId": 10021782,
     "name": "Grass Rush",
@@ -388918,6 +388926,14 @@
     "contentId": null,
     "region": null,
     "publisherId": null
+  },
+  {
+    "titleId": "CUSA60500_00",
+    "conceptId": 10021791,
+    "name": "Legolast Tiny Builder",
+    "contentId": "JP5441-CUSA60500_00-0730260369721108",
+    "region": "JP",
+    "publisherId": "JP5441"
   },
   {
     "titleId": "CUSA60501_00",
@@ -389147,9 +389163,9 @@
     "titleId": "CUSA60554_00",
     "conceptId": 10015598,
     "name": "Tibor: Tale of a Kind Vampire",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB0548-CUSA60554_00-0744301718881967",
+    "region": "UB",
+    "publisherId": "UB0548"
   },
   {
     "titleId": "CUSA60557_00",
@@ -565344,6 +565360,14 @@
     "publisherId": "UP0745"
   },
   {
+    "titleId": "PPSA36593_00",
+    "conceptId": 10018910,
+    "name": "Creature Kitchen",
+    "contentId": "UB2391-PPSA36593_00-0794791569959107",
+    "region": "UB",
+    "publisherId": "UB2391"
+  },
+  {
     "titleId": "PPSA36594_00",
     "conceptId": 10018905,
     "name": "\u30a2\u30ec\u30b5 ARETHA the SUPER FAMICOM",
@@ -577918,6 +577942,22 @@
     "contentId": "UP7552-PPSA41466_00-0156109348400858",
     "region": "UP",
     "publisherId": "UP7552"
+  },
+  {
+    "titleId": "PPSA41486_00",
+    "conceptId": 10021956,
+    "name": "Galactic Glory: Colosseum",
+    "contentId": "UB1503-PPSA41486_00-0750689086497546",
+    "region": "UB",
+    "publisherId": "UB1503"
+  },
+  {
+    "titleId": "PPSA41490_00",
+    "conceptId": 10020780,
+    "name": "DungeonBox",
+    "contentId": "UB2823-PPSA41490_00-DUNGEONBOX000000",
+    "region": "UB",
+    "publisherId": "UB2823"
   },
   {
     "titleId": "PPSA41491_00",
