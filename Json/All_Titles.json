@@ -249864,6 +249864,22 @@
     "publisherId": "UP1681"
   },
   {
+    "titleId": "CUSA39382_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "EP7960-CUSA39382_00-4500452765996130",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA39383_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "JP7943-CUSA39383_00-8865107265001313",
+    "region": "JP",
+    "publisherId": "JP7943"
+  },
+  {
     "titleId": "CUSA39385_00",
     "conceptId": 10005659,
     "name": "on Sunday",
@@ -387259,9 +387275,9 @@
     "titleId": "CUSA60180_00",
     "conceptId": 10021161,
     "name": "Lumi: A Cat in the Mist",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB0383-CUSA60180_00-0000558107724141",
+    "region": "UB",
+    "publisherId": "UB0383"
   },
   {
     "titleId": "CUSA60181_00",
@@ -388539,9 +388555,9 @@
     "titleId": "CUSA60407_00",
     "conceptId": 10009948,
     "name": "Aquapark io",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP2833-CUSA60407_00-2000000000000000",
+    "region": "UP",
+    "publisherId": "UP2833"
   },
   {
     "titleId": "CUSA60408_00",
@@ -388651,9 +388667,9 @@
     "titleId": "CUSA60434_00",
     "conceptId": 10021635,
     "name": "Tidy Up The Christmas Shop",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2024-CUSA60434_00-0590572177729382",
+    "region": "HB",
+    "publisherId": "HB2024"
   },
   {
     "titleId": "CUSA60439_00",
@@ -388904,6 +388920,22 @@
     "publisherId": "UB0111"
   },
   {
+    "titleId": "CUSA60491_00",
+    "conceptId": 10021772,
+    "name": "Minimal Chroma Enigma",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60492_00",
+    "conceptId": 10021772,
+    "name": "Minimal Chroma Enigma",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60493_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
@@ -388955,9 +388987,9 @@
     "titleId": "CUSA60506_00",
     "conceptId": 10021801,
     "name": "Mistkeeper",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2250-CUSA60506_00-0642269836722262",
+    "region": "HB",
+    "publisherId": "HB2250"
   },
   {
     "titleId": "CUSA60507_00",
@@ -389219,9 +389251,9 @@
     "titleId": "CUSA60564_00",
     "conceptId": 10021840,
     "name": "Haunted! But Sorted.",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UB1551-CUSA60564_00-HAUNTEDBUTSORTED",
+    "region": "UB",
+    "publisherId": "UB1551"
   },
   {
     "titleId": "CUSA60568_00",
@@ -389387,6 +389419,22 @@
     "titleId": "CUSA60626_00",
     "conceptId": 10022131,
     "name": "Formula Racing 2027",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60629_00",
+    "conceptId": 10022140,
+    "name": "Animals Survival",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60633_00",
+    "conceptId": 10022088,
+    "name": "Seleto in Puzzle Land PS4 & PS5",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -562352,6 +562400,14 @@
     "publisherId": "UP2005"
   },
   {
+    "titleId": "PPSA35920_00",
+    "conceptId": 10018507,
+    "name": "Cast n Chill",
+    "contentId": "HB2254-PPSA35920_00-0431011712997641",
+    "region": "HB",
+    "publisherId": "HB2254"
+  },
+  {
     "titleId": "PPSA35921_00",
     "conceptId": 10018519,
     "name": "Flying Candy",
@@ -565358,6 +565414,14 @@
     "contentId": "UP0745-PPSA36591_00-0186004203567730",
     "region": "UP",
     "publisherId": "UP0745"
+  },
+  {
+    "titleId": "PPSA36592_00",
+    "conceptId": 10018910,
+    "name": "Creature Kitchen Demo",
+    "contentId": "UB2391-PPSA36592_00-0000000000000001",
+    "region": "UB",
+    "publisherId": "UB2391"
   },
   {
     "titleId": "PPSA36593_00",
@@ -574634,10 +574698,10 @@
   {
     "titleId": "PPSA39494_00",
     "conceptId": 10019493,
-    "name": "Fate/EXTRA Record",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "contentId": "HP0036-PPSA39494_00-MAINGAMEDEMO0000",
+    "region": "HP",
+    "publisherId": "HP0036"
   },
   {
     "titleId": "PPSA39497_00",
@@ -577624,6 +577688,14 @@
     "publisherId": "HB2226"
   },
   {
+    "titleId": "PPSA41025_00",
+    "conceptId": 10021558,
+    "name": "Pixoids",
+    "contentId": "EP4358-PPSA41025_00-PIXOIDS000000001",
+    "region": "EP",
+    "publisherId": "EP4358"
+  },
+  {
     "titleId": "PPSA41027_00",
     "conceptId": 10021559,
     "name": "Christmas Inc",
@@ -577680,6 +577752,14 @@
     "publisherId": "JP5784"
   },
   {
+    "titleId": "PPSA41068_00",
+    "conceptId": 10021593,
+    "name": "Conquest 2027",
+    "contentId": "UP7592-PPSA41068_00-CONQUEST2027GAME",
+    "region": "UP",
+    "publisherId": "UP7592"
+  },
+  {
     "titleId": "PPSA41075_00",
     "conceptId": 10021598,
     "name": "Mille-Feuille Stolen Harvest",
@@ -577734,6 +577814,14 @@
     "contentId": "UP7013-PPSA41116_00-0360597057206838",
     "region": "UP",
     "publisherId": "UP7013"
+  },
+  {
+    "titleId": "PPSA41122_00",
+    "conceptId": 10021635,
+    "name": "Tidy Up The Christmas Shop",
+    "contentId": "HB2024-PPSA41122_00-0286038670935816",
+    "region": "HB",
+    "publisherId": "HB2024"
   },
   {
     "titleId": "PPSA41145_00",
@@ -577846,6 +577934,14 @@
     "contentId": "UB1503-PPSA41302_00-0484414908489941",
     "region": "UB",
     "publisherId": "UB1503"
+  },
+  {
+    "titleId": "PPSA41307_00",
+    "conceptId": 10021801,
+    "name": "Mistkeeper",
+    "contentId": "HB2250-PPSA41307_00-0193829396859564",
+    "region": "HB",
+    "publisherId": "HB2250"
   },
   {
     "titleId": "PPSA41320_00",
