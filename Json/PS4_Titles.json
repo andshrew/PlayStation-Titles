@@ -342485,6 +342485,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39178_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "HP7989-CUSA39178_00-1957685445093560",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39179_00",
     "conceptId": 10006807,
     "name": "SMILY ANGRY",
@@ -515330,13 +515341,13 @@
   {
     "titleId": "CUSA57959_00",
     "conceptId": 10018071,
-    "name": "W4IFU Station",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "name": "W4IFU STATION",
+    "contentId": "EP2402-CUSA57959_00-W4IFUSTATIONFREE",
+    "region": "EP",
+    "publisherId": "EP2402",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA57960_00",
@@ -526680,6 +526691,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA59294_00",
+    "conceptId": 10019571,
+    "name": "Arcade Archives GAIAPOLIS",
+    "contentId": "JP0571-CUSA59294_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA59295_00",
     "conceptId": 10019574,
     "name": "Word Sweep",
@@ -530468,11 +530490,11 @@
     "conceptId": 10020397,
     "name": "I Want to Play the Villain!",
     "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "region": "EP",
+    "publisherId": "EP7349",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59871_00",
@@ -531193,12 +531215,12 @@
     "titleId": "CUSA59966_00",
     "conceptId": 10020509,
     "name": "DUNGEON ARTIFACT",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JP0741-CUSA59966_00-DGNARTIFACTZZZZZ",
+    "region": "JP",
+    "publisherId": "JP0741",
     "psVR": null,
     "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59968_00",
@@ -534677,6 +534699,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60471_00",
+    "conceptId": 10021723,
+    "name": "GEMS PUZZLE",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60473_00",
     "conceptId": 10020506,
     "name": "Astral Dive",
@@ -534752,6 +534785,17 @@
     "psVR": null,
     "pS4Pro": null,
     "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60483_00",
+    "conceptId": 10021750,
+    "name": "Meltopia",
+    "contentId": "HB2906-CUSA60483_00-0031146696533307",
+    "region": "HB",
+    "publisherId": "HB2906",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60487_00",
@@ -535461,6 +535505,17 @@
     "titleId": "CUSA60612_00",
     "conceptId": 10022113,
     "name": "Zod",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60622_00",
+    "conceptId": 10021750,
+    "name": "Meltopia",
     "contentId": null,
     "region": null,
     "publisherId": null,
