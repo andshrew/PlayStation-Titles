@@ -342485,6 +342485,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39176_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "EP7960-CUSA39176_00-2668749209385417",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39178_00",
     "conceptId": 10006806,
     "name": "Tightrope Tabby",
@@ -530170,12 +530181,12 @@
     "titleId": "CUSA59811_00",
     "conceptId": 10020280,
     "name": "Cat Over Here!",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2024-CUSA59811_00-0531878371939201",
+    "region": "HB",
+    "publisherId": "HB2024",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA59812_00",
@@ -534845,34 +534856,34 @@
     "titleId": "CUSA60491_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JB2357-CUSA60491_00-MCEEU00000000000",
+    "region": "JB",
+    "publisherId": "JB2357",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60492_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JB2357-CUSA60492_00-MCENA00000000000",
+    "region": "JB",
+    "publisherId": "JB2357",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60493_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "JB2357-CUSA60493_00-MCEASJP000000000",
+    "region": "JB",
+    "publisherId": "JB2357",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60496_00",
@@ -535593,6 +535604,17 @@
     "titleId": "CUSA60633_00",
     "conceptId": 10022088,
     "name": "Seleto in Puzzle Land PS4 & PS5",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60665_00",
+    "conceptId": 10020242,
+    "name": "DFootBall - A Drone Soccer Game",
     "contentId": null,
     "region": null,
     "publisherId": null,

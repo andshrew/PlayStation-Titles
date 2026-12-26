@@ -249080,6 +249080,14 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "CUSA39176_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "EP7960-CUSA39176_00-2668749209385417",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
     "titleId": "CUSA39178_00",
     "conceptId": 10006806,
     "name": "Tightrope Tabby",
@@ -385579,9 +385587,9 @@
     "titleId": "CUSA59811_00",
     "conceptId": 10020280,
     "name": "Cat Over Here!",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2024-CUSA59811_00-0531878371939201",
+    "region": "HB",
+    "publisherId": "HB2024"
   },
   {
     "titleId": "CUSA59812_00",
@@ -388979,25 +388987,25 @@
     "titleId": "CUSA60491_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB2357-CUSA60491_00-MCEEU00000000000",
+    "region": "JB",
+    "publisherId": "JB2357"
   },
   {
     "titleId": "CUSA60492_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB2357-CUSA60492_00-MCENA00000000000",
+    "region": "JB",
+    "publisherId": "JB2357"
   },
   {
     "titleId": "CUSA60493_00",
     "conceptId": 10021772,
     "name": "Minimal Chroma Enigma",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "JB2357-CUSA60493_00-MCEASJP000000000",
+    "region": "JB",
+    "publisherId": "JB2357"
   },
   {
     "titleId": "CUSA60496_00",
@@ -389523,6 +389531,14 @@
     "titleId": "CUSA60633_00",
     "conceptId": 10022088,
     "name": "Seleto in Puzzle Land PS4 & PS5",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60665_00",
+    "conceptId": 10020242,
+    "name": "DFootBall - A Drone Soccer Game",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -445574,6 +445590,14 @@
     "contentId": "EP2919-PPSA12409_00-6500412656122898",
     "region": "EP",
     "publisherId": "EP2919"
+  },
+  {
+    "titleId": "PPSA12417_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "HP7989-PPSA12417_00-5387838463786137",
+    "region": "HP",
+    "publisherId": "HP7989"
   },
   {
     "titleId": "PPSA12422_00",
@@ -538528,6 +538552,14 @@
     "publisherId": "JP0102"
   },
   {
+    "titleId": "PPSA31248_00",
+    "conceptId": 10014609,
+    "name": "Grandpa High on Retro",
+    "contentId": "HB1592-PPSA31248_00-GRANDPAHIGHRETRO",
+    "region": "HB",
+    "publisherId": "HB1592"
+  },
+  {
     "titleId": "PPSA31249_00",
     "conceptId": 10015779,
     "name": "Peachy Derby",
@@ -573624,6 +573656,14 @@
     "publisherId": "JP5784"
   },
   {
+    "titleId": "PPSA38974_00",
+    "conceptId": 10020280,
+    "name": "Cat Over Here!",
+    "contentId": "HB2024-PPSA38974_00-0350384124930389",
+    "region": "HB",
+    "publisherId": "HB2024"
+  },
+  {
     "titleId": "PPSA38979_00",
     "conceptId": 10020281,
     "name": "Drones Attack",
@@ -574702,6 +574742,14 @@
     "contentId": "UP1564-PPSA39446_00-0022773984007414",
     "region": "UP",
     "publisherId": "UP1564"
+  },
+  {
+    "titleId": "PPSA39447_00",
+    "conceptId": 10007251,
+    "name": "Napoleon Maiden ~Moon, Night and Dreaming Rondo~",
+    "contentId": "JP8187-PPSA39447_00-0386754200995504",
+    "region": "JP",
+    "publisherId": "JP8187"
   },
   {
     "titleId": "PPSA39453_00",
@@ -576056,6 +576104,14 @@
     "publisherId": "EP0782"
   },
   {
+    "titleId": "PPSA40113_00",
+    "conceptId": 10009447,
+    "name": "Hole.io",
+    "contentId": "EP2696-PPSA40113_00-0000000000000000",
+    "region": "EP",
+    "publisherId": "EP2696"
+  },
+  {
     "titleId": "PPSA40128_00",
     "conceptId": 10012313,
     "name": "Clive Barker's Hellraiser: Revival - Demo",
@@ -576384,6 +576440,14 @@
     "publisherId": "JB2357"
   },
   {
+    "titleId": "PPSA40293_00",
+    "conceptId": 10009447,
+    "name": "Hole.io",
+    "contentId": "UP2833-PPSA40293_00-5000000000000000",
+    "region": "UP",
+    "publisherId": "UP2833"
+  },
+  {
     "titleId": "PPSA40294_00",
     "conceptId": 10021097,
     "name": "Escape: Immersion",
@@ -576590,6 +576654,14 @@
     "contentId": "UB0383-PPSA40401_00-0843304167874481",
     "region": "UB",
     "publisherId": "UB0383"
+  },
+  {
+    "titleId": "PPSA40407_00",
+    "conceptId": 10019637,
+    "name": "Trailblazer-MultiPlatform-PS-Integration",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "PPSA40414_00",
