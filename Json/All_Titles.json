@@ -249080,12 +249080,28 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "CUSA39175_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "UP7962-CUSA39175_00-8812491299455740",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
     "titleId": "CUSA39176_00",
     "conceptId": 10006806,
     "name": "Tightrope Tabby",
     "contentId": "EP7960-CUSA39176_00-2668749209385417",
     "region": "EP",
     "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA39177_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "JP7943-CUSA39177_00-7998251953480393",
+    "region": "JP",
+    "publisherId": "JP7943"
   },
   {
     "titleId": "CUSA39178_00",
@@ -389480,6 +389496,30 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60617_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60618_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60619_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "CUSA60622_00",
     "conceptId": 10021750,
     "name": "Meltopia",
@@ -389539,6 +389579,14 @@
     "titleId": "CUSA60665_00",
     "conceptId": 10020242,
     "name": "DFootBall - A Drone Soccer Game",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60667_00",
+    "conceptId": 10022220,
+    "name": "Tidy Hollow",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -445590,6 +445638,30 @@
     "contentId": "EP2919-PPSA12409_00-6500412656122898",
     "region": "EP",
     "publisherId": "EP2919"
+  },
+  {
+    "titleId": "PPSA12414_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "UP7962-PPSA12414_00-6959579262113682",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "PPSA12415_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "EP7960-PPSA12415_00-7012562458929474",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "PPSA12416_00",
+    "conceptId": 10006877,
+    "name": "Burrow Bakery",
+    "contentId": "JP7943-PPSA12416_00-3881697502017023",
+    "region": "JP",
+    "publisherId": "JP7943"
   },
   {
     "titleId": "PPSA12417_00",
@@ -574750,6 +574822,14 @@
     "contentId": "JP8187-PPSA39447_00-0386754200995504",
     "region": "JP",
     "publisherId": "JP8187"
+  },
+  {
+    "titleId": "PPSA39448_00",
+    "conceptId": 10007251,
+    "name": "Napoleon Maiden ~Moon, Night and Dreaming Rondo~",
+    "contentId": "HP8232-PPSA39448_00-0634079327112436",
+    "region": "HP",
+    "publisherId": "HP8232"
   },
   {
     "titleId": "PPSA39453_00",

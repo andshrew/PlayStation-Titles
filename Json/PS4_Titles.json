@@ -342485,12 +342485,34 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39175_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "UP7962-CUSA39175_00-8812491299455740",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39176_00",
     "conceptId": 10006806,
     "name": "Tightrope Tabby",
     "contentId": "EP7960-CUSA39176_00-2668749209385417",
     "region": "EP",
     "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA39177_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "JP7943-CUSA39177_00-7998251953480393",
+    "region": "JP",
+    "publisherId": "JP7943",
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
@@ -535535,6 +535557,39 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60617_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60618_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60619_00",
+    "conceptId": 10022121,
+    "name": "The Witch's Errand",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
     "titleId": "CUSA60622_00",
     "conceptId": 10021750,
     "name": "Meltopia",
@@ -535615,6 +535670,17 @@
     "titleId": "CUSA60665_00",
     "conceptId": 10020242,
     "name": "DFootBall - A Drone Soccer Game",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60667_00",
+    "conceptId": 10022220,
+    "name": "Tidy Hollow",
     "contentId": null,
     "region": null,
     "publisherId": null,
