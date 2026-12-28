@@ -249048,6 +249048,30 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "CUSA39167_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "UP7962-CUSA39167_00-9649823520539210",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
+    "titleId": "CUSA39168_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "EP7960-CUSA39168_00-3627848421918489",
+    "region": "EP",
+    "publisherId": "EP7960"
+  },
+  {
+    "titleId": "CUSA39170_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "HP7989-CUSA39170_00-7110934564451263",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "CUSA39171_00",
     "conceptId": 10006805,
     "name": "Wall2Wall",
@@ -369899,9 +369923,9 @@
     "titleId": "CUSA57290_00",
     "conceptId": 10017413,
     "name": "Old Boy",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "EP7099-CUSA57290_00-PPGOLDBOYJUMPING",
+    "region": "EP",
+    "publisherId": "EP7099"
   },
   {
     "titleId": "CUSA57291_00",
@@ -388528,6 +388552,14 @@
     "publisherId": null
   },
   {
+    "titleId": "CUSA60392_00",
+    "conceptId": 10021528,
+    "name": "Mewseum: Masterpieces",
+    "contentId": "EP7099-CUSA60392_00-PPGMEWSEUMMASTER",
+    "region": "EP",
+    "publisherId": "EP7099"
+  },
+  {
     "titleId": "CUSA60393_00",
     "conceptId": 10021530,
     "name": "Danchi Days",
@@ -388734,6 +388766,14 @@
     "contentId": "HB2024-CUSA60434_00-0590572177729382",
     "region": "HB",
     "publisherId": "HB2024"
+  },
+  {
+    "titleId": "CUSA60438_00",
+    "conceptId": 10021648,
+    "name": "Animal Legends: King of the Forest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
   },
   {
     "titleId": "CUSA60439_00",
@@ -389395,9 +389435,9 @@
     "titleId": "CUSA60583_00",
     "conceptId": 10021991,
     "name": "Beltbound",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "HB2250-CUSA60583_00-0439818061463599",
+    "region": "HB",
+    "publisherId": "HB2250"
   },
   {
     "titleId": "CUSA60584_00",
@@ -445228,6 +445268,14 @@
     "conceptId": 10006805,
     "name": "Wall2Wall",
     "contentId": "HP7989-PPSA12248_00-6968426968051487",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
+    "titleId": "PPSA12252_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "HP7989-PPSA12252_00-7571375084821186",
     "region": "HP",
     "publisherId": "HP7989"
   },
@@ -571680,6 +571728,14 @@
     "publisherId": "UB0696"
   },
   {
+    "titleId": "PPSA38144_00",
+    "conceptId": 10019797,
+    "name": "Blightstone",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
     "titleId": "PPSA38150_00",
     "conceptId": 10019799,
     "name": "TANUKI: Pon's Summer",
@@ -578206,6 +578262,14 @@
     "contentId": "HB2250-PPSA41207_00-0823462418084014",
     "region": "HB",
     "publisherId": "HB2250"
+  },
+  {
+    "titleId": "PPSA41208_00",
+    "conceptId": 10021718,
+    "name": "TD Survivors: Donut Defense",
+    "contentId": "UB2591-PPSA41208_00-0265606397281189",
+    "region": "UB",
+    "publisherId": "UB2591"
   },
   {
     "titleId": "PPSA41214_00",

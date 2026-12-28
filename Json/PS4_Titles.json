@@ -342441,6 +342441,39 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39167_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "UP7962-CUSA39167_00-9649823520539210",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA39168_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "EP7960-CUSA39168_00-3627848421918489",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA39170_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "HP7989-CUSA39170_00-7110934564451263",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39171_00",
     "conceptId": 10006805,
     "name": "Wall2Wall",
@@ -508610,12 +508643,12 @@
     "titleId": "CUSA57290_00",
     "conceptId": 10017413,
     "name": "Old Boy",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "EP7099-CUSA57290_00-PPGOLDBOYJUMPING",
+    "region": "EP",
+    "publisherId": "EP7099",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA57291_00",
@@ -534226,6 +534259,17 @@
     "pS5BackCompat": null
   },
   {
+    "titleId": "CUSA60392_00",
+    "conceptId": 10021528,
+    "name": "Mewseum: Masterpieces",
+    "contentId": "EP7099-CUSA60392_00-PPGMEWSEUMMASTER",
+    "region": "EP",
+    "publisherId": "EP7099",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60393_00",
     "conceptId": 10021530,
     "name": "Danchi Days",
@@ -534510,6 +534554,17 @@
     "psVR": null,
     "pS4Pro": "Supported",
     "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA60438_00",
+    "conceptId": 10021648,
+    "name": "Animal Legends: King of the Forest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
   },
   {
     "titleId": "CUSA60439_00",
@@ -535417,11 +535472,11 @@
     "titleId": "CUSA60583_00",
     "conceptId": 10021991,
     "name": "Beltbound",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2250-CUSA60583_00-0439818061463599",
+    "region": "HB",
+    "publisherId": "HB2250",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": null
   },
   {
