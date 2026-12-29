@@ -535477,7 +535477,7 @@
     "publisherId": "HB2250",
     "psVR": null,
     "pS4Pro": "Supported",
-    "pS5BackCompat": null
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60584_00",
@@ -535714,6 +535714,17 @@
     "titleId": "CUSA60633_00",
     "conceptId": 10022088,
     "name": "Seleto in Puzzle Land PS4 & PS5",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60638_00",
+    "conceptId": 10022178,
+    "name": "Super Baby Adventures",
     "contentId": null,
     "region": null,
     "publisherId": null,
