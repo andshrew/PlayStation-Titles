@@ -249928,6 +249928,14 @@
     "publisherId": "UP1681"
   },
   {
+    "titleId": "CUSA39377_00",
+    "conceptId": 10006876,
+    "name": "Otter Tackle",
+    "contentId": "UP7962-CUSA39377_00-3803335146917796",
+    "region": "UP",
+    "publisherId": "UP7962"
+  },
+  {
     "titleId": "CUSA39381_00",
     "conceptId": 10006877,
     "name": "Burrow Bakery",
@@ -386600,6 +386608,14 @@
     "publisherId": "UB0851"
   },
   {
+    "titleId": "CUSA60018_00",
+    "conceptId": 10020728,
+    "name": "Arcade Archives KUNG-FU TAIKUN",
+    "contentId": "JP0571-CUSA60018_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
+  },
+  {
     "titleId": "CUSA60019_00",
     "conceptId": 10020382,
     "name": "Isekai Rondo Otogi",
@@ -386931,9 +386947,9 @@
     "titleId": "CUSA60086_00",
     "conceptId": 10020903,
     "name": "Gravity Storm: First Mission",
-    "contentId": null,
-    "region": null,
-    "publisherId": null
+    "contentId": "UP2005-CUSA60086_00-GRAVITYSTORMFM00",
+    "region": "UP",
+    "publisherId": "UP2005"
   },
   {
     "titleId": "CUSA60088_00",
@@ -388675,6 +388691,14 @@
     "titleId": "CUSA60413_00",
     "conceptId": 10021590,
     "name": "Echoes of Dread",
+    "contentId": null,
+    "region": null,
+    "publisherId": null
+  },
+  {
+    "titleId": "CUSA60414_00",
+    "conceptId": 10021576,
+    "name": "The Last Taster: A Royal Poison Inspection Game",
     "contentId": null,
     "region": null,
     "publisherId": null
@@ -445264,6 +445288,14 @@
     "publisherId": "HP7989"
   },
   {
+    "titleId": "PPSA12244_00",
+    "conceptId": 10006804,
+    "name": "Bumble Bloom",
+    "contentId": "HP7989-PPSA12244_00-3544938397171162",
+    "region": "HP",
+    "publisherId": "HP7989"
+  },
+  {
     "titleId": "PPSA12245_00",
     "conceptId": 10006805,
     "name": "Wall2Wall",
@@ -445302,6 +445334,14 @@
     "contentId": "UP7962-PPSA12249_00-2238495193897247",
     "region": "UP",
     "publisherId": "UP7962"
+  },
+  {
+    "titleId": "PPSA12250_00",
+    "conceptId": 10006806,
+    "name": "Tightrope Tabby",
+    "contentId": "EP7960-PPSA12250_00-6417235595739148",
+    "region": "EP",
+    "publisherId": "EP7960"
   },
   {
     "titleId": "PPSA12252_00",
@@ -575448,6 +575488,14 @@
     "publisherId": "JB1609"
   },
   {
+    "titleId": "PPSA39754_00",
+    "conceptId": 10020728,
+    "name": "Arcade Archives 2 KUNG-FU TAIKUN",
+    "contentId": "JP0571-PPSA39754_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571"
+  },
+  {
     "titleId": "PPSA39760_00",
     "conceptId": 10020718,
     "name": "HELLBOUND INC",
@@ -577694,6 +577742,14 @@
     "contentId": "HB2226-PPSA40733_00-0222114115041390",
     "region": "HB",
     "publisherId": "HB2226"
+  },
+  {
+    "titleId": "PPSA40740_00",
+    "conceptId": 10021388,
+    "name": "Tilesmith",
+    "contentId": "UB1730-PPSA40740_00-0714218501943853",
+    "region": "UB",
+    "publisherId": "UB1730"
   },
   {
     "titleId": "PPSA40747_00",

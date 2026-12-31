@@ -343651,6 +343651,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39377_00",
+    "conceptId": 10006876,
+    "name": "Otter Tackle",
+    "contentId": "UP7962-CUSA39377_00-3803335146917796",
+    "region": "UP",
+    "publisherId": "UP7962",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39381_00",
     "conceptId": 10006877,
     "name": "Burrow Bakery",
@@ -531575,6 +531586,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA60018_00",
+    "conceptId": 10020728,
+    "name": "Arcade Archives KUNG-FU TAIKUN",
+    "contentId": "JP0571-CUSA60018_00-HAMPRDC000000001",
+    "region": "JP",
+    "publisherId": "JP0571",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA60019_00",
     "conceptId": 10020382,
     "name": "Isekai Rondo Otogi",
@@ -532029,12 +532051,12 @@
     "titleId": "CUSA60086_00",
     "conceptId": 10020903,
     "name": "Gravity Storm: First Mission",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "UP2005-CUSA60086_00-GRAVITYSTORMFM00",
+    "region": "UP",
+    "publisherId": "UP2005",
     "psVR": null,
-    "pS4Pro": null,
-    "pS5BackCompat": null
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
   },
   {
     "titleId": "CUSA60088_00",
@@ -534427,6 +534449,17 @@
     "titleId": "CUSA60413_00",
     "conceptId": 10021590,
     "name": "Echoes of Dread",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60414_00",
+    "conceptId": 10021576,
+    "name": "The Last Taster: A Royal Poison Inspection Game",
     "contentId": null,
     "region": null,
     "publisherId": null,
