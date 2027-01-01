@@ -343662,6 +343662,28 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39379_00",
+    "conceptId": 10006876,
+    "name": "Otter Tackle",
+    "contentId": "JP7943-CUSA39379_00-8028522824399247",
+    "region": "JP",
+    "publisherId": "JP7943",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
+    "titleId": "CUSA39380_00",
+    "conceptId": 10006876,
+    "name": "Otter Tackle",
+    "contentId": "HP7989-CUSA39380_00-1325611279315153",
+    "region": "HP",
+    "publisherId": "HP7989",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39381_00",
     "conceptId": 10006877,
     "name": "Burrow Bakery",
@@ -535703,6 +535725,17 @@
     "titleId": "CUSA60623_00",
     "conceptId": 10022123,
     "name": "Doki Monsters: Quest",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60624_00",
+    "conceptId": 10022129,
+    "name": "Little Lumi",
     "contentId": null,
     "region": null,
     "publisherId": null,
