@@ -343662,6 +343662,17 @@
     "pS5BackCompat": "Compatible"
   },
   {
+    "titleId": "CUSA39378_00",
+    "conceptId": 10006876,
+    "name": "Otter Tackle",
+    "contentId": "EP7960-CUSA39378_00-1112104253860486",
+    "region": "EP",
+    "publisherId": "EP7960",
+    "psVR": null,
+    "pS4Pro": "Supported",
+    "pS5BackCompat": "Compatible"
+  },
+  {
     "titleId": "CUSA39379_00",
     "conceptId": 10006876,
     "name": "Otter Tackle",
@@ -534196,11 +534207,11 @@
     "titleId": "CUSA60375_00",
     "conceptId": 10021090,
     "name": "Dungeon Quest",
-    "contentId": null,
-    "region": null,
-    "publisherId": null,
+    "contentId": "HB2875-CUSA60375_00-0651752254636443",
+    "region": "HB",
+    "publisherId": "HB2875",
     "psVR": null,
-    "pS4Pro": null,
+    "pS4Pro": "Supported",
     "pS5BackCompat": null
   },
   {
@@ -535835,6 +535846,17 @@
     "titleId": "CUSA60690_00",
     "conceptId": 10022248,
     "name": "Scrap Carnival Together",
+    "contentId": null,
+    "region": null,
+    "publisherId": null,
+    "psVR": null,
+    "pS4Pro": null,
+    "pS5BackCompat": null
+  },
+  {
+    "titleId": "CUSA60711_00",
+    "conceptId": 10022285,
+    "name": "15 IN 1 Super Retro Collection",
     "contentId": null,
     "region": null,
     "publisherId": null,
